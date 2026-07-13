@@ -1,0 +1,2 @@
+VCD info: dumpfile ./vcd/gcd.vcd opened for output.
+gcd_tb.v:116: $finish called at 1200000 (1ps)

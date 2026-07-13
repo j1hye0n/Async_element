@@ -1,0 +1,165 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu May 14 23:39:54 2026
+# Process ID         : 3482998
+# Current directory  : /home/jjh/asyn/fibonacci
+# Command line       : vivado
+# Log file           : /home/jjh/asyn/fibonacci/vivado.log
+# Journal file       : /home/jjh/asyn/fibonacci/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 2902.453 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 202184 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/jjh/asyn/fibonacci/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+reset_run impl_1 -prev_step 
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files /home/jjh/asyn/fibonacci/project_1/project_1.srcs/sources_1/ip/ila_0/ila_0.xci] -no_script -reset -force -quiet
+remove_files  -fileset ila_0 /home/jjh/asyn/fibonacci/project_1/project_1.srcs/sources_1/ip/ila_0/ila_0.xci
+update_compile_order -fileset sources_1
+launch_simulation
+launch_simulation
+launch_simulation
+launch_simulation
+launch_simulation
+launch_simulation
+source fibonacci_tb.tcl
+save_wave_config {/home/jjh/asyn/fibonacci/project_1/fibonacci_tb_behav.wcfg}
+add_files -fileset sim_1 -norecurse /home/jjh/asyn/fibonacci/project_1/fibonacci_tb_behav.wcfg
+set_property xsim.view /home/jjh/asyn/fibonacci/project_1/fibonacci_tb_behav.wcfg [get_filesets sim_1]
+relaunch_sim
+run all
+save_wave_config {/home/jjh/asyn/fibonacci/project_1/fibonacci_tb_behav.wcfg}
+relaunch_sim
+relaunch_sim
+save_wave_config {/home/jjh/asyn/fibonacci/project_1/fibonacci_tb_behav.wcfg}
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+close_sim
+launch_simulation
+open_wave_config /home/jjh/asyn/fibonacci/project_1/fibonacci_tb_behav.wcfg
+source fibonacci_tb.tcl
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close_sim
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config /home/jjh/asyn/fibonacci/project_1/fibonacci_tb_behav.wcfg
+source fibonacci_tb.tcl
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+get_pins u_J0/click
+get_pins u_J0/*click*
+get_pins u_J0/*
+get_pins u_J0/phase_reg/Q
+get_pins u_J0/click/Q
+get_pins u_J0/phase_out_reg/C
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+reset_run synth_1
+refresh_design
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+close_design
+open_run impl_1
+get_pins u_J0/phase_out_reg/C
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+reset_run synth_1
+close_design
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+get_pins r0_out_reg[*]/C
+get_pins u_R0/click_inferred_i_.*?/O
+get_pins u_R0/click_inferred_i_./O
+get_pins u_R0/click_inferred_i_*/O
+get_pins u_RF1/o_click
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+get_pins u_R0/click_inferred_i_*/O
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+reset_run impl_1 -prev_step 
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+report_clock_networks -name {network_1}
+report_clock_interaction -delay_type min_max -significant_digits 3 -name timing_1
+get_pins u_R0/o_click
+report_timing -from [get_pins u_R0/o_click] -to [get_pins u_RF1/o_click]
+report_timing -from [get_pins u_R0/o_click]
+report_timing -to [get_pins u_RF1/o_click]
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+close_design
+open_run impl_1
+report_timing -from [get_pins u_R0/click_inferred_i_1/O] -to [get_pins u_RF0/click_inferred_i_1/O]
+report_timing -from [get_pins u_R0/click_inferred_i_1/O]
+report_timing -to [get_pins u_RF0/click_inferred_i_1/O]
+report_timing -from [get_pins u_RF0/click_inferred_i_1/O]
+create_clock -help
+save_constraints -force
+reset_run synth_1
+reset_run impl_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+close_design
+open_run impl_1
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+save_wave_config {/home/jjh/asyn/fibonacci/project_1/fibonacci_tb_behav.wcfg}
+close_sim

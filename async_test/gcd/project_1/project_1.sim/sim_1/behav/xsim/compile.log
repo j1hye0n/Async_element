@@ -1,0 +1,16 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/comparator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module comparator
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module datapath
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/gcd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module GCD
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/substractor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module substractor
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/tb_gcd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench_GCD

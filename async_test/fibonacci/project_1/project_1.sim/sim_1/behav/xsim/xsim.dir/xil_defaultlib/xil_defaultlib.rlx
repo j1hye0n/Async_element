@@ -1,0 +1,14 @@
+0.7
+2020.2
+May 21 2025
+22:59:56
+/home/jjh/asyn/fibonacci/add_block.v,1778475673,verilog,,/home/jjh/asyn/fibonacci/barrier.v,/home/jjh/asyn/fibonacci/defs.v,add_block,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/fibonacci/barrier.v,1778781792,verilog,,/home/jjh/asyn/fibonacci/decoup_hs_reg.v,,barrier,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/fibonacci/decoup_hs_reg.v,1778770737,verilog,,/home/jjh/asyn/fibonacci/fibonacci.v,/home/jjh/asyn/fibonacci/defs.v,decoup_hs_reg,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/fibonacci/defs.v,1778467532,verilog,,,,,,,,,,,,
+/home/jjh/asyn/fibonacci/delay_element.v,1778467681,verilog,,/home/jjh/asyn/fibonacci/fibonacci.v,,delay_element,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/fibonacci/fibonacci.v,1778780524,verilog,,/home/jjh/asyn/fibonacci/join.v,/home/jjh/asyn/fibonacci/defs.v,fibonacci,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/fibonacci/fibonacci_tb.v,1778781545,verilog,,,/home/jjh/asyn/fibonacci/defs.v,fibonacci_tb,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/fibonacci/join.v,1778781706,verilog,,/home/jjh/asyn/fibonacci/reg_fork.v,/home/jjh/asyn/fibonacci/defs.v,join_type,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/fibonacci/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+/home/jjh/asyn/fibonacci/reg_fork.v,1778773969,verilog,,/home/jjh/asyn/fibonacci/fibonacci_tb.v,/home/jjh/asyn/fibonacci/defs.v,reg_fork,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,

@@ -1,0 +1,258 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu May  7 21:36:35 2026
+# Process ID         : 1799961
+# Current directory  : /home/jjh/asyn/gcd/lab/project_1/project_1.runs/synth_1
+# Command line       : vivado -log gcd.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source gcd.tcl
+# Log file           : /home/jjh/asyn/gcd/lab/project_1/project_1.runs/synth_1/gcd.vds
+# Journal file       : /home/jjh/asyn/gcd/lab/project_1/project_1.runs/synth_1/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 2900.966 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 206788 MB
+#-----------------------------------------------------------
+source gcd.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/jjh/asyn/gcd/lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/jjh/asyn/gcd/lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top gcd -part xc7a100tftg256-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1800035
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1955.211 ; gain = 391.758 ; free physical = 111438 ; free virtual = 197991
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'gcd' [/home/jjh/asyn/gcd/lab/gcd.v:19]
+INFO: [Synth 8-6157] synthesizing module 'mux' [/home/jjh/asyn/gcd/lab/mux.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'mux' (0#1) [/home/jjh/asyn/gcd/lab/mux.v:1]
+INFO: [Synth 8-6157] synthesizing module 'reg_fork' [/home/jjh/asyn/gcd/lab/reg_fork.v:1]
+	Parameter PHASE_INIT_A bound to: 1'b0 
+	Parameter PHASE_INIT_B bound to: 1'b0 
+	Parameter PHASE_INIT_C bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'reg_fork' (0#1) [/home/jjh/asyn/gcd/lab/reg_fork.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sel_a_not_b' [/home/jjh/asyn/gcd/lab/sel_a_not_b.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'sel_a_not_b' (0#1) [/home/jjh/asyn/gcd/lab/sel_a_not_b.v:1]
+INFO: [Synth 8-6157] synthesizing module 'fork_type' [/home/jjh/asyn/gcd/lab/fork_type.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'fork_type' (0#1) [/home/jjh/asyn/gcd/lab/fork_type.v:1]
+INFO: [Synth 8-6157] synthesizing module 'demux' [/home/jjh/asyn/gcd/lab/demux.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'demux' (0#1) [/home/jjh/asyn/gcd/lab/demux.v:1]
+INFO: [Synth 8-6157] synthesizing module 'decoup_hs_reg' [/home/jjh/asyn/gcd/lab/decoup_hs_reg.v:1]
+	Parameter DATA_WIDTH bound to: 1 - type: integer 
+	Parameter VALUE bound to: 1 - type: integer 
+	Parameter PHASE_INIT_IN bound to: 1'b0 
+	Parameter PHASE_INIT_OUT bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'decoup_hs_reg' (0#1) [/home/jjh/asyn/gcd/lab/decoup_hs_reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sel_a_larger_b' [/home/jjh/asyn/gcd/lab/sel_a_larger_b.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'sel_a_larger_b' (0#1) [/home/jjh/asyn/gcd/lab/sel_a_larger_b.v:1]
+INFO: [Synth 8-6157] synthesizing module 'a_minus_b' [/home/jjh/asyn/gcd/lab/a_minus_b.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'a_minus_b' (0#1) [/home/jjh/asyn/gcd/lab/a_minus_b.v:2]
+INFO: [Synth 8-6157] synthesizing module 'b_minus_a' [/home/jjh/asyn/gcd/lab/b_minus_a.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'b_minus_a' (0#1) [/home/jjh/asyn/gcd/lab/b_minus_a.v:2]
+INFO: [Synth 8-6157] synthesizing module 'merge' [/home/jjh/asyn/gcd/lab/merge.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'merge' (0#1) [/home/jjh/asyn/gcd/lab/merge.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'gcd' (0#1) [/home/jjh/asyn/gcd/lab/gcd.v:19]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2030.148 ; gain = 466.695 ; free physical = 111342 ; free virtual = 197895
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2047.961 ; gain = 484.508 ; free physical = 111340 ; free virtual = 197894
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tftg256-2
+INFO: [Device 21-403] Loading part xc7a100tftg256-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2047.961 ; gain = 484.508 ; free physical = 111339 ; free virtual = 197893
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2056.867 ; gain = 493.414 ; free physical = 111338 ; free virtual = 197893
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input    8 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 25    
++---Registers : 
+	               16 Bit    Registers := 3     
+	                1 Bit    Registers := 23    
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2194.781 ; gain = 631.328 ; free physical = 111180 ; free virtual = 197738
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2194.781 ; gain = 631.328 ; free physical = 111180 ; free virtual = 197738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2194.781 ; gain = 631.328 ; free physical = 111180 ; free virtual = 197738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/lab/mux.v:27]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/lab/mux.v:28]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/lab/reg_fork.v:25]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/lab/fork_type.v:25]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/lab/decoup_hs_reg.v:23]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/lab/reg_fork.v:25]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/lab/merge.v:25]
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.594 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.594 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.594 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.594 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.594 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.594 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |     5|
+|2     |LUT1   |    21|
+|3     |LUT2   |    28|
+|4     |LUT3   |    19|
+|5     |LUT4   |    27|
+|6     |LUT6   |     6|
+|7     |FDCE   |    69|
+|8     |FDPE   |     2|
+|9     |IBUF   |    19|
+|10    |OBUF   |    18|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+---------------+------+
+|      |Instance |Module         |Cells |
++------+---------+---------------+------+
+|1     |top      |               |   214|
+|2     |  u_MX0  |mux            |    27|
+|3     |  u_RF0  |reg_fork__1    |    24|
+|4     |  u_CL0  |sel_a_not_b    |     3|
+|5     |  u_F0   |fork_type      |     4|
+|6     |  u_DX0  |demux__1       |     9|
+|7     |  u_R0   |decoup_hs_reg  |     7|
+|8     |  u_RF1  |reg_fork       |    24|
+|9     |  u_CL1  |sel_a_larger_b |     9|
+|10    |  u_DX1  |demux          |     9|
+|11    |  u_CL2  |a_minus_b      |    10|
+|12    |  u_CL3  |b_minus_a      |    10|
+|13    |  u_MER0 |merge          |    41|
++------+---------+---------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.594 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 8 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.594 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2356.602 ; gain = 793.141 ; free physical = 111069 ; free virtual = 197627
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2370.469 ; gain = 0.000 ; free physical = 111162 ; free virtual = 197719
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2506.051 ; gain = 0.000 ; free physical = 111140 ; free virtual = 197698
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 910cda78
+INFO: [Common 17-83] Releasing license: Synthesis
+38 Infos, 8 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:14 . Memory (MB): peak = 2506.086 ; gain = 942.633 ; free physical = 111140 ; free virtual = 197698
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1715.248; main = 1680.542; forked = 272.847
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3217.922; main = 2506.055; forked = 960.137
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2530.062 ; gain = 0.000 ; free physical = 111140 ; free virtual = 197698
+INFO: [Common 17-1381] The checkpoint '/home/jjh/asyn/gcd/lab/project_1/project_1.runs/synth_1/gcd.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file gcd_utilization_synth.rpt -pb gcd_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu May  7 21:36:53 2026...

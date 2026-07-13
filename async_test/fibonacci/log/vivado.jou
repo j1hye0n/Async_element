@@ -1,0 +1,167 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed May 13 20:25:08 2026
+# Process ID         : 2618283
+# Current directory  : /home/jjh/asyn/fibonacci
+# Command line       : vivado
+# Log file           : /home/jjh/asyn/fibonacci/vivado.log
+# Journal file       : /home/jjh/asyn/fibonacci/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 211135 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/jjh/asyn/fibonacci/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source fibonacci_tb.tcl
+close_sim
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+open_run synth_1 -name synth_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+get_pins -hierarchical -filter {IS_CLOCK == 1}
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOCK == 1}
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOCK == 1 && IS_SEQUENTIAL == 1}
+foreach pin [get_pins -hierarchical -filter {REF_PIN_NAME == C}] {
+puts "$pin -> [get_nets -of_objects $pins]"
+}
+get_pins [get_nets -hierarchical *click*]
+get_nets -hierarchical *click*
+close_design
+close_design
+add_files -fileset constrs_1 -norecurse /home/jjh/asyn/fibonacci/cons.xdc
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+reset_run impl_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+get_nets uR0/click
+get_nets uR0/click*
+get_nets uR0/*click*
+get_nets *click*
+get_pins *click*
+get_pins -hierarchical *click*
+open_run synth_1 -name synth_1
+close_design
+close_design
+open_run synth_1 -name synth_1
+get_pins -hierarchical -filter {REF_PIN_NAME ==c && IS_CLOCK ==1}
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOCK ==1}
+close_design
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOCK ==1}
+close_design
+close_project
+open_project /home/jjh/asyn/fibonacci/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+get_pins -hierarchical -filter {REF_PIN_NAME==C && IS_CLOK==1}
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOK == 1}
+close_design
+open_run synth_1 -name synth_1
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOK == 1}
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOCK == 1}
+close_design
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOCK == 1}
+close_design
+open_run impl_1
+get_pins -hierarchical -filter {REF_PIN_NAME == C && IS_CLOCK == 1}
+get_nets -hierarchical *click*
+get_nets -hierarchical u_J0/click
+get_nets -hierarchical u_RF1/click
+get_nets -hierarchical u_RF1/click*
+get_nets -hierarchical *u_RF1*/*click*
+get_nets -hierarchical u_RF1*/*click*
+get_pins uRF1/click
+get_pins -filter {NAME =~ uRF1/click}
+get_pins -hierarchical  -filter {NAME =~ uRF1/click}
+get_nets uRF1/click
+get_nets -hierarchical *click*
+close_design
+open_run synth_1 -name synth_1
+close_design
+close_project
+open_project /home/jjh/asyn/fibonacci/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+get_pins uR0/click
+get_pins uR0/click/*
+get_pins *uR0*/*click*/*
+get_pins *click*
+get_pins -hierarchical *click*
+get_pins u_R0/click_inferred_i_1/0
+get_pins -hierarchical u_R0/click_inferred_i_1/O
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close_design
+update_compile_order -fileset sources_1
+create_ip -name ila -vendor xilinx.com -library ip -version 6.2 -module_name ila_0
+set_property -dict [list \
+  CONFIG.C_NUM_OF_PROBES {6} \
+  CONFIG.C_PROBE0_WIDTH {16} \
+] [get_ips ila_0]
+generate_target {instantiation_template} [get_files /home/jjh/asyn/fibonacci/project_1/project_1.srcs/sources_1/ip/ila_0/ila_0.xci]
+update_compile_order -fileset sources_1
+generate_target all [get_files  /home/jjh/asyn/fibonacci/project_1/project_1.srcs/sources_1/ip/ila_0/ila_0.xci]
+catch { config_ip_cache -export [get_ips -all ila_0] }
+export_ip_user_files -of_objects [get_files /home/jjh/asyn/fibonacci/project_1/project_1.srcs/sources_1/ip/ila_0/ila_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] /home/jjh/asyn/fibonacci/project_1/project_1.srcs/sources_1/ip/ila_0/ila_0.xci]
+launch_runs ila_0_synth_1 -jobs 12
+wait_on_run ila_0_synth_1
+export_simulation -lib_map_path [list {modelsim=/home/jjh/asyn/fibonacci/project_1/project_1.cache/compile_simlib/modelsim} {questa=/home/jjh/asyn/fibonacci/project_1/project_1.cache/compile_simlib/questa} {xcelium=/home/jjh/asyn/fibonacci/project_1/project_1.cache/compile_simlib/xcelium} {vcs=/home/jjh/asyn/fibonacci/project_1/project_1.cache/compile_simlib/vcs} {riviera=/home/jjh/asyn/fibonacci/project_1/project_1.cache/compile_simlib/riviera}] -of_objects [get_files /home/jjh/asyn/fibonacci/project_1/project_1.srcs/sources_1/ip/ila_0/ila_0.xci] -directory /home/jjh/asyn/fibonacci/project_1/project_1.ip_user_files/sim_scripts -ip_user_files_dir /home/jjh/asyn/fibonacci/project_1/project_1.ip_user_files -ipstatic_source_dir /home/jjh/asyn/fibonacci/project_1/project_1.ip_user_files/ipstatic -use_ip_compiled_libs -force -quiet
+set_property part xczu7ev-ffvc1156-2-e [current_project]
+reset_run ila_0_synth_1
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+get_nets u_R0/click
+get_nets u_RF0/click
+get_nets u_R0/click
+get_port pll_clk
+get_nets u_J0/click
+get_pins u_J0/click/Q
+get_pins u_J0/click/*
+get_pins u_J0/phase_reg_Q
+get_pins u_J0/phase_reg/Q
+get_pins u_R0/click
+get_pins u_RF0/click
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+get_pins u_R0/click
+get_pins u_RF0/click
+close_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1

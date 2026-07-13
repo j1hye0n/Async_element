@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" \
+"../../../../../comparator.v" \
+"../../../../../controller.v" \
+"../../../../../datapath.v" \
+"../../../../../gcd.v" \
+"../../../../../mux.v" \
+"../../../../../register.v" \
+"../../../../../substractor.v" \
+"../../../../../tb_gcd.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

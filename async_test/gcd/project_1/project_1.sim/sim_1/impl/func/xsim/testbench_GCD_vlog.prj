@@ -1,0 +1,7 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" \
+"testbench_GCD_func_impl.v" \
+"../../../../../../tb_gcd.v" \
+
+# Do not sort compile order
+nosort

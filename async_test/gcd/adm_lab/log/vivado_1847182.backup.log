@@ -1,0 +1,615 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu May  7 23:06:48 2026
+# Process ID         : 1847182
+# Current directory  : /home/jjh/asyn/gcd/adm_lab
+# Command line       : vivado
+# Log file           : /home/jjh/asyn/gcd/adm_lab/vivado.log
+# Journal file       : /home/jjh/asyn/gcd/adm_lab/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 211032 MB
+#-----------------------------------------------------------
+start_gui
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/emb-plus-vpr-4616/1.0/board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/emb-plus-vpr-4616/1.1/board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu116/1.4/board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu116/1.5/board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu1500/1.2/board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:scu35:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/scu35/1.0/board.xml as part xcsu35p-sbvb625-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:v80:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/v80/1.0/board.xml as part xcv80-lsva4737-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/2.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.3/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.4 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.4/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.3/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.6/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.7/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu110/1.4/board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.0/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.3/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.4/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu128/production/1.0/board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu129/production/1.0/board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu1525/1.3/board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.2/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek385/1.0/board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.2/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/2.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.3/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.1/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.1/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.2/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+open_project /home/jjh/asyn/gcd/adm_lab/project_1/project_1.xpr
+INFO: [Project 1-313] Project file moved from '/home/jjh/asyn/gcd/lab/project_1' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/jjh/asyn/gcd/adm_lab/project_1/project_1.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/emb-plus-vpr-4616/1.0/board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/emb-plus-vpr-4616/1.1/board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu116/1.4/board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu116/1.5/board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu1500/1.2/board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:scu35:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/scu35/1.0/board.xml as part xcsu35p-sbvb625-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:v80:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/v80/1.0/board.xml as part xcv80-lsva4737-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/2.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.3/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.4 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.4/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.3/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.6/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.7/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu110/1.4/board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.0/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.3/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.4/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu128/production/1.0/board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu129/production/1.0/board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu1525/1.3/board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/production/1.2/board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek385/1.0/board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/production/1.2/board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/2.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.3 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.3/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.1/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.1 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.1/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.2 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/production/1.2/board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at /tools/Xilinx/2025.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/2025.1/Vivado/data/ip'.
+update_compile_order -fileset sources_1
+get_pins *click*
+ERROR: [Common 17-53] User Exception: No open design. Please open an elaborated, synthesized or implemented design before executing this command.
+get_pins [get_nets *click*]
+ERROR: [Common 17-53] User Exception: No open design. Please open an elaborated, synthesized or implemented design before executing this command.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs synth_1 -jobs 12
+[Thu May  7 23:08:39 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a100tftg256-2
+INFO: [Device 21-403] Loading part xc7a100tftg256-2
+INFO: [Project 1-5699] Read binary netlist with skipMacroContent - 1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10178.980 ; gain = 0.000 ; free physical = 113673 ; free virtual = 200233
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10269.840 ; gain = 0.000 ; free physical = 113576 ; free virtual = 200137
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:13 ; elapsed = 00:00:05 . Memory (MB): peak = 10662.785 ; gain = 628.918 ; free physical = 113250 ; free virtual = 199811
+get_pins *click*
+WARNING: [Vivado 12-508] No pins matched '*click*'.
+get_pins [get_nets *click*]
+WARNING: [Vivado 12-507] No nets matched '*click*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_nets *click*
+WARNING: [Vivado 12-507] No nets matched '*click*'.
+get_nets -hierarchical *click*
+u_DX0/click_ack u_DX0/click_req u_DX0/click_req21_in u_DX1/click_ack u_DX1/click_req u_DX1/click_req21_in u_F0/click u_MER0/click u_MX0/click_ack u_MX0/click_req u_R0/click u_RF0/click u_RF1/click
+get_pins -hierarchical u_DX0/click*
+WARNING: [Vivado 12-508] No pins matched 'u_DX0/click*'.
+get_pins [get_nets -hierarchical u_DX0/click*]
+WARNING: [Vivado 12-507] No nets matched 'u_DX0/click*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_pins [get_nets -hierarchical u_DX0/click*/*]
+WARNING: [Vivado 12-507] No nets matched 'u_DX0/click*/*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_pins -hierarchical [get_nets -hierarchical u_DX0/click*]
+WARNING: [Vivado 12-507] No nets matched 'u_DX0/click*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_pins -hierarchical [get_nets -hierarchical *u_DX0/click*]
+WARNING: [Vivado 12-507] No nets matched '*u_DX0/click*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_pins -hierarchical [get_nets -hierarchical .*/u_DX0/click*]
+WARNING: [Vivado 12-507] No nets matched '.*/u_DX0/click*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_pins -hierarchical [get_nets -hierarchical .*/u_MX0/*click*]
+WARNING: [Vivado 12-507] No nets matched '.*/u_MX0/*click*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_pins -hierarchical [get_nets -hierarchical u_MX0/*click*]
+WARNING: [Vivado 12-507] No nets matched 'u_MX0/*click*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_pins -hierarchical [get_nets -hierarchical u_MX0/click*]
+WARNING: [Vivado 12-507] No nets matched 'u_MX0/click*'.
+WARNING: [Vivado 12-508] No pins matched ''.
+get_pins -hierarchical [get_nets -hierarchical *click*]
+WARNING: [Vivado 12-508] No pins matched 'u_DX0/click_ack'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX0/click_req'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX0/click_req21_in'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX1/click_ack'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX1/click_req'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX1/click_req21_in'.
+WARNING: [Vivado 12-508] No pins matched 'u_F0/click'.
+WARNING: [Vivado 12-508] No pins matched 'u_MER0/click'.
+WARNING: [Vivado 12-508] No pins matched 'u_MX0/click_ack'.
+WARNING: [Vivado 12-508] No pins matched 'u_MX0/click_req'.
+WARNING: [Vivado 12-508] No pins matched 'u_R0/click'.
+WARNING: [Vivado 12-508] No pins matched 'u_RF0/click'.
+WARNING: [Vivado 12-508] No pins matched 'u_RF1/click'.
+get_pins -hierarchical [get_nets -hierarchical click*]
+WARNING: [Vivado 12-508] No pins matched 'u_DX0/click_ack'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX0/click_req'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX0/click_req21_in'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX1/click_ack'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX1/click_req'.
+WARNING: [Vivado 12-508] No pins matched 'u_DX1/click_req21_in'.
+WARNING: [Vivado 12-508] No pins matched 'u_F0/click'.
+WARNING: [Vivado 12-508] No pins matched 'u_MER0/click'.
+WARNING: [Vivado 12-508] No pins matched 'u_MX0/click_ack'.
+WARNING: [Vivado 12-508] No pins matched 'u_MX0/click_req'.
+WARNING: [Vivado 12-508] No pins matched 'u_R0/click'.
+WARNING: [Vivado 12-508] No pins matched 'u_RF0/click'.
+WARNING: [Vivado 12-508] No pins matched 'u_RF1/click'.
+get_pins -of_objects [get_nets -hierarchical click*]
+u_DX0/phase_a_reg/C u_DX0/phase_a_i_2/O u_DX0/phase_b_reg/C u_DX0/phase_c_reg/C u_DX0/phase_b_i_2/O u_DX0/phase_a_reg/D u_DX0/phase_a_i_1/O u_DX1/phase_a_reg/C u_DX1/phase_a_i_2/O u_DX1/phase_b_reg/C u_DX1/phase_c_reg/C u_DX1/phase_b_i_2/O u_DX1/phase_a_reg/D u_DX1/phase_a_i_1/O u_F0/phase_reg/C u_F0/click_inferred_i_1/O u_MER0/data_reg_reg[0]/C u_MER0/data_reg_reg[10]/C u_MER0/data_reg_reg[11]/C u_MER0/data_reg_reg[12]/C u_MER0/data_reg_reg[13]/C u_MER0/data_reg_reg[14]/C u_MER0/data_reg_reg[15]/C u_MER0/data_reg_reg[1]/C u_MER0/data_reg_reg[2]/C u_MER0/data_reg_reg[3]/C u_MER0/data_reg_reg[4]/C u_MER0/data_reg_reg[5]/C u_MER0/data_reg_reg[6]/C u_MER0/data_reg_reg[7]/C u_MER0/data_reg_reg[8]/C u_MER0/data_reg_reg[9]/C u_MER0/phase_c_reg/C u_MER0/click_inferred_i_1/O u_MX0/phase_a_reg/C u_MX0/phase_b_reg/C u_MX0/phase_sel_reg/C u_MX0/click_ack_inferred_i_1/O u_MX0/phase_c_reg/C u_MX0/click_req_inferred_i_1/O u_R0/data_sig_reg[0]/C u_R0/phase_in_reg/C u_R0/phase_out_reg/C u_R0/click_inferred_i_1/O u_RF0/data_reg_reg[0]/C u_RF0/data_reg_reg[10]/C u_RF0/data_reg_reg[11]/C u_RF0/data_reg_reg[12]/C u_RF0/data_reg_reg[13]/C u_RF0/data_reg_reg[14]/C u_RF0/data_reg_reg[15]/C u_RF0/data_reg_reg[1]/C u_RF0/data_reg_reg[2]/C u_RF0/data_reg_reg[3]/C u_RF0/data_reg_reg[4]/C u_RF0/data_reg_reg[5]/C u_RF0/data_reg_reg[6]/C u_RF0/data_reg_reg[7]/C u_RF0/data_reg_reg[8]/C u_RF0/data_reg_reg[9]/C u_RF0/phase_a_reg/C u_RF0/phase_b_reg/C u_RF0/phase_c_reg/C u_RF0/click_inferred_i_1/O u_RF1/data_reg_reg[0]/C u_RF1/data_reg_reg[10]/C u_RF1/data_reg_reg[11]/C u_RF1/data_reg_reg[12]/C u_RF1/data_reg_reg[13]/C u_RF1/data_reg_reg[14]/C u_RF1/data_reg_reg[15]/C u_RF1/data_reg_reg[1]/C u_RF1/data_reg_reg[2]/C u_RF1/data_reg_reg[3]/C u_RF1/data_reg_reg[4]/C u_RF1/data_reg_reg[5]/C u_RF1/data_reg_reg[6]/C u_RF1/data_reg_reg[7]/C u_RF1/data_reg_reg[8]/C u_RF1/data_reg_reg[9]/C u_RF1/phase_a_reg/C u_RF1/phase_b_reg/C u_RF1/phase_c_reg/C u_RF1/click_inferred_i_1/O
+get_pins -of_objects [get_nets -hierarchical u_MX0/click*]
+WARNING: [Vivado 12-507] No nets matched 'u_MX0/click*'.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of_objects [get_nets -hierarchical u_MX0/click*]'.
+get_pins -of_objects [get_nets -hierarchical .*/u_MX0/click*]
+WARNING: [Vivado 12-507] No nets matched '.*/u_MX0/click*'.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of_objects [get_nets -hierarchical .*/u_MX0/click*]'.
+get_pins -of_objects [get_nets -hierarchical u_DX0/click*]
+WARNING: [Vivado 12-507] No nets matched 'u_DX0/click*'.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of_objects [get_nets -hierarchical u_DX0/click*]'.
+get_pins -of_objects [get_nets -hierarchical u_DXO/click*]
+WARNING: [Vivado 12-507] No nets matched 'u_DXO/click*'.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of_objects [get_nets -hierarchical u_DXO/click*]'.
+get_pins -of_objects [get_nets -hierarchical u_DXo/click*]
+WARNING: [Vivado 12-507] No nets matched 'u_DXo/click*'.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of_objects [get_nets -hierarchical u_DXo/click*]'.
+get_pins -hierarchical u_DX0/click*
+WARNING: [Vivado 12-508] No pins matched 'u_DX0/click*'.
+get_pins -hierarchical *u_DX0/click*
+WARNING: [Vivado 12-508] No pins matched '*u_DX0/click*'.
+get_pins -hierarchical .*/click*
+WARNING: [Vivado 12-508] No pins matched '.*/click*'.
+get_pins -hierarchical .*click*
+WARNING: [Vivado 12-508] No pins matched '.*click*'.
+get_pins -hierarchical *click*
+u_F0/click_inferred_i_1/O u_F0/click_inferred_i_1/I0 u_F0/click_inferred_i_1/I1 u_F0/click_inferred_i_1/I2 u_MER0/click_inferred_i_1/O u_MER0/click_inferred_i_1/I0 u_MER0/click_inferred_i_1/I1 u_MX0/click_ack_inferred_i_1/O u_MX0/click_ack_inferred_i_1/I0 u_MX0/click_ack_inferred_i_1/I1 u_MX0/click_req_inferred_i_1/O u_MX0/click_req_inferred_i_1/I0 u_MX0/click_req_inferred_i_1/I1 u_MX0/click_req_inferred_i_1/I2 u_MX0/click_req_inferred_i_1/I3 u_MX0/click_req_inferred_i_1/I4 u_MX0/click_req_inferred_i_1/I5 u_MX0/click_req_inferred_i_2/O u_MX0/click_req_inferred_i_2/I0 u_MX0/click_req_inferred_i_2/I1 u_R0/click_inferred_i_1/O u_R0/click_inferred_i_1/I0 u_R0/click_inferred_i_1/I1 u_R0/click_inferred_i_1/I2 u_R0/click_inferred_i_1/I3 u_RF0/click_inferred_i_1/O u_RF0/click_inferred_i_1/I0 u_RF0/click_inferred_i_1/I1 u_RF0/click_inferred_i_1/I2 u_RF0/click_inferred_i_1/I3 u_RF0/click_inferred_i_1/I4 u_RF0/click_inferred_i_1/I5 u_RF1/click_inferred_i_1/O u_RF1/click_inferred_i_1/I0 u_RF1/click_inferred_i_1/I1 u_RF1/click_inferred_i_1/I2 u_RF1/click_inferred_i_1/I3 u_RF1/click_inferred_i_1/I4 u_RF1/click_inferred_i_1/I5
+get_cells -hierarchical *u_MX0*
+u_MX0
+get_pins -hierarchical *u_MX0*/click*
+WARNING: [Vivado 12-508] No pins matched '*u_MX0*/click*'.
+get_pins -hierarchical *u_MX0*/*click*
+WARNING: [Vivado 12-508] No pins matched '*u_MX0*/*click*'.
+get_pins [get_cells -hierarchical *u_MX0*]/click*
+WARNING: [Vivado 12-508] No pins matched 'u_MX0/click*'.
+get_pins -filter {NAME =~ u_MX0*click*} -hierarchical *
+u_MX0/click_ack_inferred_i_1/O u_MX0/click_ack_inferred_i_1/I0 u_MX0/click_ack_inferred_i_1/I1 u_MX0/click_req_inferred_i_1/O u_MX0/click_req_inferred_i_1/I0 u_MX0/click_req_inferred_i_1/I1 u_MX0/click_req_inferred_i_1/I2 u_MX0/click_req_inferred_i_1/I3 u_MX0/click_req_inferred_i_1/I4 u_MX0/click_req_inferred_i_1/I5 u_MX0/click_req_inferred_i_2/O u_MX0/click_req_inferred_i_2/I0 u_MX0/click_req_inferred_i_2/I1
+get_pins -filter {NAME =~ u_DX0*click*} -hierarchical *
+WARNING: [Vivado 12-508] No pins matched 'get_pins -filter {NAME =~ u_DX0*click*} -hierarchical *'.
+get_pins -filter {NAME =~ *u_DX0*click*} -hierarchical *
+WARNING: [Vivado 12-508] No pins matched 'get_pins -filter {NAME =~ *u_DX0*click*} -hierarchical *'.
+get_cells *u_DX0*
+u_DX0
+get_pins -filter {NAME =~ *u_DX0*/*click*} -hierarchical *
+WARNING: [Vivado 12-508] No pins matched 'get_pins -filter {NAME =~ *u_DX0*/*click*} -hierarchical *'.
+get_pins -of_objects [get_cells -hierarchical *u_DX0*] -filter {NAME=~ *click*}
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of_objects [get_cells -hierarchical *u_DX0*] -filter {NAME=~ *click*}'.
+get_pins -of_objects [get_cells -hierarchical *u_MX0*] -filter {NAME=~ *click*}
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of_objects [get_cells -hierarchical *u_MX0*] -filter {NAME=~ *click*}'.
+get_pins -of_objects [get_cells -hierarchical *u_MX0*] -filter {NAME=~ *click*/C}
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of_objects [get_cells -hierarchical *u_MX0*] -filter {NAME=~ *click*/C}'.
+get_pins -of_objects [get_cells -hierarchical *u_MX0*] "*click*/C"
+ERROR: [Vivado 12-615] Cannot specify '-patterns' with '-of_objects'.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs synth_1 -jobs 12
+[Fri May  8 00:19:49 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+get_pins -hierarchical -filter {NAME =~ *u_DX0/phase_a_i_*/O}
+u_DX0/phase_a_i_1/O u_DX0/phase_a_i_2/O u_DX0/phase_a_i_3/O
+close_design
+add_files -fileset constrs_1 -norecurse /home/jjh/asyn/gcd/adm_lab/cons/cons.xdc
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs synth_1 -jobs 12
+[Fri May  8 00:47:10 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 12
+[Fri May  8 00:49:31 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+open_run impl_1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11106.336 ; gain = 0.000 ; free physical = 109773 ; free virtual = 196354
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11106.336 ; gain = 0.000 ; free physical = 109775 ; free virtual = 196356
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11124.879 ; gain = 0.000 ; free physical = 109759 ; free virtual = 196340
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11124.879 ; gain = 0.000 ; free physical = 109759 ; free virtual = 196340
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11124.879 ; gain = 0.000 ; free physical = 109759 ; free virtual = 196340
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11124.879 ; gain = 0.000 ; free physical = 109759 ; free virtual = 196340
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11124.879 ; gain = 0.000 ; free physical = 109759 ; free virtual = 196340
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11124.879 ; gain = 0.000 ; free physical = 109759 ; free virtual = 196340
+Restored from archive | CPU: 0.020000 secs | Memory: 0.227264 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11124.879 ; gain = 0.000 ; free physical = 109759 ; free virtual = 196340
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11124.879 ; gain = 0.000 ; free physical = 109759 ; free virtual = 196340
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:14 ; elapsed = 00:00:07 . Memory (MB): peak = 11295.770 ; gain = 189.434 ; free physical = 109520 ; free virtual = 196101
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 00:54:57 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 00:54:57 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109583 ; free virtual = 196165
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109579 ; free virtual = 196161
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109588 ; free virtual = 196169
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109588 ; free virtual = 196169
+Read PlaceDB: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109588 ; free virtual = 196169
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109588 ; free virtual = 196169
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109588 ; free virtual = 196169
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109588 ; free virtual = 196169
+Restored from archive | CPU: 0.020000 secs | Memory: 0.224747 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11305.660 ; gain = 0.000 ; free physical = 109588 ; free virtual = 196169
+refresh_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:08 . Memory (MB): peak = 11313.051 ; gain = 7.391 ; free physical = 109504 ; free virtual = 196091
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+get_pins -hierarchical -filter {NAME =~ *u_R0/click_inferred_*/O}
+u_R0/click_inferred_i_1/O
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 01:22:32 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 01:22:33 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111501 ; free virtual = 198084
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111501 ; free virtual = 198084
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111498 ; free virtual = 198081
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111498 ; free virtual = 198081
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111498 ; free virtual = 198081
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111498 ; free virtual = 198081
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111498 ; free virtual = 198081
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111498 ; free virtual = 198081
+Restored from archive | CPU: 0.020000 secs | Memory: 0.224747 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111498 ; free virtual = 198081
+refresh_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:08 . Memory (MB): peak = 11313.051 ; gain = 0.000 ; free physical = 111411 ; free virtual = 197998
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 01:46:35 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 01:46:36 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109606 ; free virtual = 196190
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109620 ; free virtual = 196204
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109616 ; free virtual = 196200
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109616 ; free virtual = 196200
+Read PlaceDB: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109616 ; free virtual = 196200
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109616 ; free virtual = 196200
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109616 ; free virtual = 196200
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109616 ; free virtual = 196200
+Restored from archive | CPU: 0.020000 secs | Memory: 0.224747 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11337.043 ; gain = 0.000 ; free physical = 109616 ; free virtual = 196200
+refresh_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 11347.051 ; gain = 10.008 ; free physical = 109588 ; free virtual = 196177
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 01:55:04 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 01:55:05 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111487 ; free virtual = 198071
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111485 ; free virtual = 198070
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111485 ; free virtual = 198069
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111485 ; free virtual = 198069
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111485 ; free virtual = 198069
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111485 ; free virtual = 198069
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111485 ; free virtual = 198069
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111485 ; free virtual = 198069
+Restored from archive | CPU: 0.020000 secs | Memory: 0.224747 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11347.051 ; gain = 0.000 ; free physical = 111485 ; free virtual = 198069
+refresh_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 11352.051 ; gain = 5.000 ; free physical = 111459 ; free virtual = 198048
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 02:02:10 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 02:02:11 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111469 ; free virtual = 198054
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111468 ; free virtual = 198053
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111466 ; free virtual = 198051
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111466 ; free virtual = 198051
+Read PlaceDB: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111466 ; free virtual = 198051
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111466 ; free virtual = 198051
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111466 ; free virtual = 198051
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111466 ; free virtual = 198051
+Restored from archive | CPU: 0.020000 secs | Memory: 0.224747 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111466 ; free virtual = 198051
+refresh_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 111453 ; free virtual = 198043
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 02:05:10 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 02:05:10 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109574 ; free virtual = 196159
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109574 ; free virtual = 196159
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109585 ; free virtual = 196171
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109585 ; free virtual = 196171
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109585 ; free virtual = 196171
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109585 ; free virtual = 196171
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109585 ; free virtual = 196171
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109585 ; free virtual = 196171
+Restored from archive | CPU: 0.020000 secs | Memory: 0.224747 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109585 ; free virtual = 196171
+refresh_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109557 ; free virtual = 196147
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 02:07:46 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 02:07:47 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110612 ; free virtual = 197199
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110623 ; free virtual = 197209
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110613 ; free virtual = 197199
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110613 ; free virtual = 197199
+Read PlaceDB: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110613 ; free virtual = 197199
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110613 ; free virtual = 197199
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110613 ; free virtual = 197199
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110613 ; free virtual = 197199
+Restored from archive | CPU: 0.020000 secs | Memory: 0.224609 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110613 ; free virtual = 197199
+refresh_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 110589 ; free virtual = 197180
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 02:23:08 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 02:23:08 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109605 ; free virtual = 196192
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109603 ; free virtual = 196190
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109612 ; free virtual = 196199
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109612 ; free virtual = 196199
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109612 ; free virtual = 196199
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109612 ; free virtual = 196199
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109612 ; free virtual = 196199
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109612 ; free virtual = 196199
+Restored from archive | CPU: 0.020000 secs | Memory: 0.224747 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109612 ; free virtual = 196199
+refresh_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109524 ; free virtual = 196116
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp with file /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp
+launch_runs impl_1 -jobs 12
+[Fri May  8 02:25:59 2026] Launched synth_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/runme.log
+[Fri May  8 02:26:00 2026] Launched impl_1...
+Run output will be captured here: /home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109627 ; free virtual = 196214
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109625 ; free virtual = 196212
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109625 ; free virtual = 196212
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109625 ; free virtual = 196212
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109625 ; free virtual = 196212
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109625 ; free virtual = 196212
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109625 ; free virtual = 196212
+Read Physdb Files: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109625 ; free virtual = 196212
+Restored from archive | CPU: 0.030000 secs | Memory: 0.224609 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109625 ; free virtual = 196212
+refresh_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 11352.051 ; gain = 0.000 ; free physical = 109607 ; free virtual = 196199
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri May  8 02:33:21 2026...

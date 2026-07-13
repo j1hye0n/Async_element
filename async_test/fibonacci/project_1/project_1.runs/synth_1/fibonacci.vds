@@ -1,0 +1,276 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri May 15 05:57:56 2026
+# Process ID         : 3705729
+# Current directory  : /home/jjh/asyn/fibonacci/project_1/project_1.runs/synth_1
+# Command line       : vivado -log fibonacci.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fibonacci.tcl
+# Log file           : /home/jjh/asyn/fibonacci/project_1/project_1.runs/synth_1/fibonacci.vds
+# Journal file       : /home/jjh/asyn/fibonacci/project_1/project_1.runs/synth_1/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 206096 MB
+#-----------------------------------------------------------
+source fibonacci.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/jjh/asyn/fibonacci/project_1/project_1.srcs/utils_1/imports/synth_1/fibonacci.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/jjh/asyn/fibonacci/project_1/project_1.srcs/utils_1/imports/synth_1/fibonacci.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top fibonacci -part xczu7ev-ffvc1156-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3705836
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2794.746 ; gain = 147.859 ; free physical = 107440 ; free virtual = 194473
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'fibonacci' [/home/jjh/asyn/fibonacci/fibonacci.v:4]
+INFO: [Synth 8-6157] synthesizing module 'reg_fork' [/home/jjh/asyn/fibonacci/reg_fork.v:2]
+	Parameter PHASE_INIT_A bound to: 0 - type: integer 
+	Parameter PHASE_INIT_B bound to: 1 - type: integer 
+	Parameter PHASE_INIT_C bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'reg_fork' (0#1) [/home/jjh/asyn/fibonacci/reg_fork.v:2]
+INFO: [Synth 8-6157] synthesizing module 'reg_fork__parameterized0' [/home/jjh/asyn/fibonacci/reg_fork.v:2]
+	Parameter PHASE_INIT_A bound to: 0 - type: integer 
+	Parameter PHASE_INIT_B bound to: 0 - type: integer 
+	Parameter PHASE_INIT_C bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'reg_fork__parameterized0' (0#1) [/home/jjh/asyn/fibonacci/reg_fork.v:2]
+INFO: [Synth 8-6157] synthesizing module 'barrier' [/home/jjh/asyn/fibonacci/barrier.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'barrier' (0#1) [/home/jjh/asyn/fibonacci/barrier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'join_type' [/home/jjh/asyn/fibonacci/join.v:3]
+	Parameter PHASE_INIT_OUT bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'join_type' (0#1) [/home/jjh/asyn/fibonacci/join.v:3]
+INFO: [Synth 8-6157] synthesizing module 'decoup_hs_reg' [/home/jjh/asyn/fibonacci/decoup_hs_reg.v:2]
+	Parameter PHASE_INIT_IN bound to: 0 - type: integer 
+	Parameter PHASE_INIT_OUT bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'decoup_hs_reg' (0#1) [/home/jjh/asyn/fibonacci/decoup_hs_reg.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'fibonacci' (0#1) [/home/jjh/asyn/fibonacci/fibonacci.v:4]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2868.684 ; gain = 221.797 ; free physical = 107345 ; free virtual = 194378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2868.684 ; gain = 221.797 ; free physical = 107345 ; free virtual = 194378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2868.684 ; gain = 221.797 ; free physical = 107345 ; free virtual = 194378
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2876.684 ; gain = 0.000 ; free physical = 107345 ; free virtual = 194378
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/jjh/asyn/fibonacci/cons.xdc]
+WARNING: [Vivado 12-508] No pins matched 'u_R0/click_inferred_i_1/O'. [/home/jjh/asyn/fibonacci/cons.xdc:4]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_pins u_R0/click_inferred_i_1/O]'. [/home/jjh/asyn/fibonacci/cons.xdc:4]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'u_RF0/click_inferred_i_1/O'. [/home/jjh/asyn/fibonacci/cons.xdc:5]
+WARNING: [Vivado 12-627] No clocks matched 'clk_R0'. [/home/jjh/asyn/fibonacci/cons.xdc:5]
+INFO: [Vivado 12-626] No clocks found. Please use 'create_clock' or 'create_generated_clock' command to create clocks. [/home/jjh/asyn/fibonacci/cons.xdc:5]
+WARNING: [Vivado 12-508] No pins matched 'u_RF0/click_inferred_i_1/O'. [/home/jjh/asyn/fibonacci/cons.xdc:5]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins u_RF0/click_inferred_i_1/O]'. [/home/jjh/asyn/fibonacci/cons.xdc:5]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'u_RF0/click_inferred_i_1/O'. [/home/jjh/asyn/fibonacci/cons.xdc:6]
+WARNING: [Vivado 12-627] No clocks matched 'clk_RF0'. [/home/jjh/asyn/fibonacci/cons.xdc:6]
+INFO: [Vivado 12-626] No clocks found. Please use 'create_clock' or 'create_generated_clock' command to create clocks. [/home/jjh/asyn/fibonacci/cons.xdc:6]
+WARNING: [Vivado 12-508] No pins matched 'u_RF1/click_inferred_i_1/O'. [/home/jjh/asyn/fibonacci/cons.xdc:6]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins u_RF0/click_inferred_i_1/O]'. [/home/jjh/asyn/fibonacci/cons.xdc:6]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [/home/jjh/asyn/fibonacci/cons.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2959.703 ; gain = 0.000 ; free physical = 107348 ; free virtual = 194382
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2959.738 ; gain = 0.000 ; free physical = 107348 ; free virtual = 194382
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2959.738 ; gain = 312.852 ; free physical = 107398 ; free virtual = 194431
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2967.707 ; gain = 320.820 ; free physical = 107398 ; free virtual = 194431
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2967.707 ; gain = 320.820 ; free physical = 107398 ; free virtual = 194431
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2967.707 ; gain = 320.820 ; free physical = 107396 ; free virtual = 194430
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   16 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 8     
++---Registers : 
+	               16 Bit    Registers := 3     
+	                1 Bit    Registers := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2967.707 ; gain = 320.820 ; free physical = 107423 ; free virtual = 194461
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 3593.441 ; gain = 946.555 ; free physical = 106918 ; free virtual = 193957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 3593.441 ; gain = 946.555 ; free physical = 106918 ; free virtual = 193957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 3603.457 ; gain = 956.570 ; free physical = 106910 ; free virtual = 193949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/fibonacci/reg_fork.v:29]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/fibonacci/reg_fork.v:29]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/fibonacci/join.v:22]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/fibonacci/decoup_hs_reg.v:23]
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3787.270 ; gain = 1140.383 ; free physical = 106793 ; free virtual = 193832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3787.270 ; gain = 1140.383 ; free physical = 106793 ; free virtual = 193832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3787.270 ; gain = 1140.383 ; free physical = 106793 ; free virtual = 193832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3787.270 ; gain = 1140.383 ; free physical = 106793 ; free virtual = 193832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3787.270 ; gain = 1140.383 ; free physical = 106793 ; free virtual = 193832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3787.270 ; gain = 1140.383 ; free physical = 106793 ; free virtual = 193832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY8 |     2|
+|2     |LUT1   |    16|
+|3     |LUT2   |    26|
+|4     |LUT3   |     3|
+|5     |FDCE   |    53|
+|6     |FDPE   |     4|
+|7     |IBUF   |     3|
+|8     |OBUF   |    17|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3787.270 ; gain = 1140.383 ; free physical = 106793 ; free virtual = 193832
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 5 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 3787.270 ; gain = 1049.328 ; free physical = 106793 ; free virtual = 193832
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 3787.270 ; gain = 1140.383 ; free physical = 106793 ; free virtual = 193832
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3787.270 ; gain = 0.000 ; free physical = 106793 ; free virtual = 193832
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3787.270 ; gain = 0.000 ; free physical = 106972 ; free virtual = 194011
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 3 instances
+
+Synth Design complete | Checksum: b79c82a3
+INFO: [Common 17-83] Releasing license: Synthesis
+35 Infos, 12 Warnings, 3 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:28 . Memory (MB): peak = 3787.270 ; gain = 2257.195 ; free physical = 106972 ; free virtual = 194011
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3044.613; main = 2860.053; forked = 271.331
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4667.598; main = 3713.586; forked = 960.137
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3787.270 ; gain = 0.000 ; free physical = 106972 ; free virtual = 194011
+INFO: [Common 17-1381] The checkpoint '/home/jjh/asyn/fibonacci/project_1/project_1.runs/synth_1/fibonacci.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file fibonacci_utilization_synth.rpt -pb fibonacci_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri May 15 05:58:28 2026...

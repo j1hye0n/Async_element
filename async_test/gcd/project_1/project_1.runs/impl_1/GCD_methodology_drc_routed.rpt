@@ -1,0 +1,678 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Thu May  7 17:34:03 2026
+| Host         : woong-Super-Server running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_methodology -file GCD_methodology_drc_routed.rpt -pb GCD_methodology_drc_routed.pb -rpx GCD_methodology_drc_routed.rpx
+| Design       : GCD
+| Device       : xc7a100tftg256-2
+| Speed File   : -2
+| Design State : Fully Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 101
++-----------+----------+---------------------------------------------------+--------+
+| Rule      | Severity | Description                                       | Checks |
++-----------+----------+---------------------------------------------------+--------+
+| TIMING-18 | Warning  | Missing input or output delay                     | 33     |
+| XDCH-1    | Warning  | Hold option missing in multicycle path constraint | 2      |
+| XDCH-2    | Warning  | Same min and max delay values on IO port          | 66     |
++-----------+----------+---------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-18#1 Warning
+Missing input or output delay  
+An input delay is missing on in2[0] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An input delay is missing on in2[10] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An input delay is missing on in2[11] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#4 Warning
+Missing input or output delay  
+An input delay is missing on in2[12] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#5 Warning
+Missing input or output delay  
+An input delay is missing on in2[13] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#6 Warning
+Missing input or output delay  
+An input delay is missing on in2[14] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#7 Warning
+Missing input or output delay  
+An input delay is missing on in2[15] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#8 Warning
+Missing input or output delay  
+An input delay is missing on in2[16] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#9 Warning
+Missing input or output delay  
+An input delay is missing on in2[17] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#10 Warning
+Missing input or output delay  
+An input delay is missing on in2[18] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#11 Warning
+Missing input or output delay  
+An input delay is missing on in2[19] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#12 Warning
+Missing input or output delay  
+An input delay is missing on in2[1] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#13 Warning
+Missing input or output delay  
+An input delay is missing on in2[20] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#14 Warning
+Missing input or output delay  
+An input delay is missing on in2[21] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#15 Warning
+Missing input or output delay  
+An input delay is missing on in2[22] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#16 Warning
+Missing input or output delay  
+An input delay is missing on in2[23] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#17 Warning
+Missing input or output delay  
+An input delay is missing on in2[24] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#18 Warning
+Missing input or output delay  
+An input delay is missing on in2[25] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#19 Warning
+Missing input or output delay  
+An input delay is missing on in2[26] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#20 Warning
+Missing input or output delay  
+An input delay is missing on in2[27] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#21 Warning
+Missing input or output delay  
+An input delay is missing on in2[28] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#22 Warning
+Missing input or output delay  
+An input delay is missing on in2[29] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#23 Warning
+Missing input or output delay  
+An input delay is missing on in2[2] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#24 Warning
+Missing input or output delay  
+An input delay is missing on in2[30] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#25 Warning
+Missing input or output delay  
+An input delay is missing on in2[31] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#26 Warning
+Missing input or output delay  
+An input delay is missing on in2[3] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#27 Warning
+Missing input or output delay  
+An input delay is missing on in2[4] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#28 Warning
+Missing input or output delay  
+An input delay is missing on in2[5] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#29 Warning
+Missing input or output delay  
+An input delay is missing on in2[6] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#30 Warning
+Missing input or output delay  
+An input delay is missing on in2[7] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#31 Warning
+Missing input or output delay  
+An input delay is missing on in2[8] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#32 Warning
+Missing input or output delay  
+An input delay is missing on in2[9] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#33 Warning
+Missing input or output delay  
+An output delay is missing on done relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+XDCH-1#1 Warning
+Hold option missing in multicycle path constraint  
+A multicycle constraint has been set to override the setup relationship, but no multicycle constraint has been defined to change the hold relationship. As a result, the default hold for those paths is derived from the setup and may not be evaluated as expected.
+set_multicycle_path -setup -from [get_cells {d1/rout/rnout_reg[*]}] -to [get_ports {out[*]}] 1
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 12)
+Related violations: <none>
+
+XDCH-1#2 Warning
+Hold option missing in multicycle path constraint  
+A multicycle constraint has been set to override the setup relationship, but no multicycle constraint has been defined to change the hold relationship. As a result, the default hold for those paths is derived from the setup and may not be evaluated as expected.
+set_multicycle_path -setup -from [get_cells {d1/rout/rnout_reg[*]}] -to [get_ports {out[*]}] 2
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 10)
+Related violations: <none>
+
+XDCH-2#1 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'go' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports go]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 4)
+Related violations: <none>
+
+XDCH-2#2 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[0]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#3 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[10]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#4 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[11]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#5 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[12]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#6 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[13]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#7 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[14]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#8 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[15]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#9 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[16]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#10 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[17]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#11 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[18]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#12 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[19]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#13 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[1]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#14 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[20]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#15 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[21]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#16 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[22]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#17 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[23]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#18 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[24]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#19 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[25]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#20 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[26]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#21 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[27]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#22 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[28]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#23 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[29]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#24 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[2]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#25 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[30]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#26 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[31]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#27 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[3]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#28 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[4]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#29 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[5]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#30 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[6]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#31 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[7]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#32 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[8]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#33 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'in1[9]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports {in1[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 5)
+Related violations: <none>
+
+XDCH-2#34 Warning
+Same min and max delay values on IO port  
+The same input delay of 1.000 ns has been defined on port 'rst' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_input_delay -clock clk 1.000 [get_ports rst]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 3)
+Related violations: <none>
+
+XDCH-2#35 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[0]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#36 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[10]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#37 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[11]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#38 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[12]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#39 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[13]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#40 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[14]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#41 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[15]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#42 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[16]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#43 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[17]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#44 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[18]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#45 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[19]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#46 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[1]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#47 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[20]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#48 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[21]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#49 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[22]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#50 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[23]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#51 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[24]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#52 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[25]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#53 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[26]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#54 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[27]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#55 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[28]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#56 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[29]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#57 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[2]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#58 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[30]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#59 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[31]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#60 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[3]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#61 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[4]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#62 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[5]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#63 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[6]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#64 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[7]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#65 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[8]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+XDCH-2#66 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'out[9]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [get_ports {out[*]}]
+/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc (Line: 7)
+Related violations: <none>
+
+

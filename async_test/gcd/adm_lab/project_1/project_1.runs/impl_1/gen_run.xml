@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tftg256-2" LaunchTime="1778569245">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="gcd_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="gcd_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="gcd.vdi"/>
+  <File Type="BG-DRC" Name="gcd.drc"/>
+  <File Type="BG-BGN" Name="gcd.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="gcd.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="gcd.ltx"/>
+  <File Type="PL-LTX-FILE" Name="gcd_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="gcd_boot.ltx"/>
+  <File Type="LTX-FILE" Name="gcd.ltx"/>
+  <File Type="PL-BIF-FILE" Name="gcd_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="gcd_boot.bif"/>
+  <File Type="BIF-FILE" Name="gcd.bif"/>
+  <File Type="MMI-FILE" Name="gcd.mmi"/>
+  <File Type="RBD_FILE" Name="gcd.rbd"/>
+  <File Type="NPI_FILE" Name="gcd.npi"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="gcd_pld_unmask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="gcd_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="gcd_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="gcd_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="gcd_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="gcd_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="gcd_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="gcd_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="gcd_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="gcd_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="gcd_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="gcd_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="gcd_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="gcd_markers.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="gcd_markers.rnpi"/>
+  <File Type="RCDO-FILE" Name="gcd.rcdo"/>
+  <File Type="RNPI_FILE" Name="gcd.rnpi"/>
+  <File Type="CFI_FILE" Name="gcd.cfi"/>
+  <File Type="RCFI_FILE" Name="gcd.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="gcd_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="gcd_boot.pdi"/>
+  <File Type="PDI-FILE" Name="gcd.pdi"/>
+  <File Type="BITSTR-MMI" Name="gcd.mmi"/>
+  <File Type="BITSTR-BMM" Name="gcd_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="gcd.nky"/>
+  <File Type="BITSTR-RBT" Name="gcd.rbt"/>
+  <File Type="BITSTR-MSK" Name="gcd.msk"/>
+  <File Type="BG-BIN" Name="gcd.bin"/>
+  <File Type="BG-BIT" Name="gcd.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="gcd_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="gcd_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="gcd_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="gcd_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="gcd_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="gcd_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="gcd_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="gcd_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="gcd_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="gcd_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="gcd_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="gcd_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="gcd_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="gcd_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="gcd_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="gcd_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="gcd_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="gcd_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="gcd_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="gcd_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="gcd_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="gcd_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="gcd_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="gcd_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="gcd_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="gcd_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="gcd_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="gcd_drc_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="gcd_utilization_routed.pb"/>
+  <File Type="ROUTE-UTIL" Name="gcd_utilization_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="gcd_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="gcd_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="gcd_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="gcd_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="gcd_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="gcd_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="gcd_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="gcd_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="gcd_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="gcd_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="gcd_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="gcd_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="gcd_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="gcd_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="gcd_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="gcd_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="gcd_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="gcd_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="gcd_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="gcd_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="gcd_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="gcd_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="gcd_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="gcd.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="gcd_methodology_drc_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="gcd_utilization_opted.pb"/>
+  <File Type="OPT-UTIL" Name="gcd_utilization_opted.rpt"/>
+  <File Type="OPT-DRC" Name="gcd_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="gcd_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="gcd_timing_summary_init.rpt"/>
+  <File Type="REPORTS-TCL" Name="gcd_reports.tcl"/>
+  <File Type="PA-TCL" Name="gcd.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../defs.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../a_minus_b.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../b_minus_a.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../decoup_hs_reg.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../demux.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../fork_type.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../merge.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../mux.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../reg_fork.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../sel_a_larger_b.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../sel_a_not_b.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../gcd.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../gcd_tb.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../timescale.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="gcd"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../cons/cons.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/gcd.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

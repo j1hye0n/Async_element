@@ -1,0 +1,11 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/project_1/project_1.sim/sim_1/impl/func/xsim/testbench_GCD_func_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module GCD
+INFO: [VRFC 10-311] analyzing module comparator
+INFO: [VRFC 10-311] analyzing module controller
+INFO: [VRFC 10-311] analyzing module datapath
+INFO: [VRFC 10-311] analyzing module register
+INFO: [VRFC 10-311] analyzing module register_0
+INFO: [VRFC 10-311] analyzing module register_1
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/tb_gcd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench_GCD

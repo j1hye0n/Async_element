@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="fibonacci_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="fibonacci_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="191.980 ns"></ZoomStartTime>
+      <ZoomEndTime time="322.190 ns"></ZoomEndTime>
+      <Cursor1Time time="206.010 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="119"></NameColumnWidth>
+      <ValueColumnWidth column_width="103"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="4" />
+   <wave_markers>
+      <marker label="" time="212000" />
+   </wave_markers>
+   <wvobject type="logic" fp_name="/fibonacci_tb/u_FIB/u_RF0/o_click">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">o_click</obj_property>
+      <obj_property name="ObjectShortName">o_click</obj_property>
+      <obj_property name="label">RF0_click</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/fibonacci_tb/u_FIB/u_RF1/o_click">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">o_click</obj_property>
+      <obj_property name="ObjectShortName">o_click</obj_property>
+      <obj_property name="label">RF1_click</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/fibonacci_tb/u_FIB/u_J0/click">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">click</obj_property>
+      <obj_property name="ObjectShortName">click</obj_property>
+      <obj_property name="label">J0_click</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/fibonacci_tb/u_FIB/u_R0/o_click">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">o_click</obj_property>
+      <obj_property name="ObjectShortName">o_click</obj_property>
+      <obj_property name="label">R0_click</obj_property>
+   </wvobject>
+</wave_config>

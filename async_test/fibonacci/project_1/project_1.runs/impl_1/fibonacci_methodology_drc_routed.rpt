@@ -1,0 +1,176 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Fri May 15 06:00:06 2026
+| Host         : woong-Super-Server running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_methodology -file fibonacci_methodology_drc_routed.rpt -pb fibonacci_methodology_drc_routed.pb -rpx fibonacci_methodology_drc_routed.rpx
+| Design       : fibonacci
+| Device       : xczu7ev-ffvc1156-2-e
+| Speed File   : -2
+| Design State : Fully Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 27
++-----------+------------------+---------------------------------------------------------+--------+
+| Rule      | Severity         | Description                                             | Checks |
++-----------+------------------+---------------------------------------------------------+--------+
+| TIMING-2  | Critical Warning | Invalid primary clock source pin                        | 1      |
+| TIMING-4  | Critical Warning | Invalid primary clock redefinition on a clock tree      | 1      |
+| TIMING-7  | Critical Warning | No common node between related clocks                   | 1      |
+| TIMING-14 | Critical Warning | LUT on the clock tree                                   | 3      |
+| TIMING-17 | Critical Warning | Non-clocked sequential cell                             | 1      |
+| TIMING-36 | Critical Warning | Invalid Generated Clock due to missing edge propagation | 2      |
+| TIMING-18 | Warning          | Missing input or output delay                           | 18     |
++-----------+------------------+---------------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-2#1 Critical Warning
+Invalid primary clock source pin  
+A primary clock clk_R0 is created on an inappropriate pin u_R0/click_inferred_i_1/O. It is recommended to create a primary clock only on a proper clock source (input port or primitive output pin with no timing arc)
+Related violations: <none>
+
+TIMING-4#1 Critical Warning
+Invalid primary clock redefinition on a clock tree  
+Invalid clock redefinition on a clock tree. The primary clock clk_R0 is defined downstream of clock clk_RF0 and overrides its insertion delay and/or waveform definition
+Related violations: <none>
+
+TIMING-7#1 Critical Warning
+No common node between related clocks  
+The clocks clk_RF0 and clk_RF1 are related (timed together) but they have no common node. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_RF0] -to [get_clocks clk_RF1]
+Related violations: <none>
+
+TIMING-14#1 Critical Warning
+LUT on the clock tree  
+The LUT u_R0/click_inferred_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-14#2 Critical Warning
+LUT on the clock tree  
+The LUT u_RF0/click_inferred_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-14#3 Critical Warning
+LUT on the clock tree  
+The LUT u_RF1/click_inferred_i_1 has been found on the clock tree. Run opt_design to optimize the clock trees, then re-run report_methodology. If LUT(s) are still present in the clock trees, modify the RTL or the synthesis options accordingly to move the clock gating logic to dedicated clock enable resources. Keep in mind that post-opt_design database cannot be used for pin-planning tasks
+Related violations: <none>
+
+TIMING-17#1 Critical Warning
+Non-clocked sequential cell  
+The clock pin u_J0/phase_out_reg/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-36#1 Critical Warning
+Invalid Generated Clock due to missing edge propagation  
+There is no rising/falling edge propagation between master clock clk_R0 to generated clock clk_RF0
+Related violations: <none>
+
+TIMING-36#2 Critical Warning
+Invalid Generated Clock due to missing edge propagation  
+There is no rising/falling edge propagation between master clock clk_RF0 to generated clock clk_RF1
+Related violations: <none>
+
+TIMING-18#1 Warning
+Missing input or output delay  
+An input delay is missing on i_rstn relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[0] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[10] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#4 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[11] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#5 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[12] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#6 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[13] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#7 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[14] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#8 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[15] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#9 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[1] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#10 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[2] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#11 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[3] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#12 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[4] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#13 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[5] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#14 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[6] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#15 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[7] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#16 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[8] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#17 Warning
+Missing input or output delay  
+An output delay is missing on o_RESULT[9] relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+TIMING-18#18 Warning
+Missing input or output delay  
+An output delay is missing on o_out_req relative to the rising and/or falling clock edge(s) of clk_R0.
+Related violations: <none>
+
+

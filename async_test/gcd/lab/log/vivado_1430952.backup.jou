@@ -1,0 +1,46 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu May  7 02:22:44 2026
+# Process ID         : 1430952
+# Current directory  : /home/jjh/asyn/gcd/no_change
+# Command line       : vivado
+# Log file           : /home/jjh/asyn/gcd/no_change/vivado.log
+# Journal file       : /home/jjh/asyn/gcd/no_change/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 211084 MB
+#-----------------------------------------------------------
+start_gui
+create_project project_1 /home/jjh/asyn/gcd/no_change/project_1 -part xc7a100tftg256-2
+add_files -norecurse {/home/jjh/asyn/gcd/no_change/demux.v /home/jjh/asyn/gcd/no_change/mux.v /home/jjh/asyn/gcd/no_change/fork_type.v /home/jjh/asyn/gcd/no_change/reg_fork.v /home/jjh/asyn/gcd/no_change/sel_a_larger_b.v /home/jjh/asyn/gcd/no_change/decoup_hs_reg.v /home/jjh/asyn/gcd/no_change/timescale.v /home/jjh/asyn/gcd/no_change/defs.v /home/jjh/asyn/gcd/no_change/b_minus_a.v /home/jjh/asyn/gcd/no_change/sel_a_not_b.v /home/jjh/asyn/gcd/no_change/a_minus_b.v /home/jjh/asyn/gcd/no_change/gcd.v /home/jjh/asyn/gcd/no_change/merge.v}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse /home/jjh/asyn/gcd/no_change/gcd_tb.v
+update_compile_order -fileset sim_1
+update_compile_order -fileset sources_1
+launch_simulation
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+launch_simulation
+source gcd_tb.tcl
+update_compile_order -fileset sim_1
+relaunch_sim
+run all
+save_wave_config {/home/jjh/asyn/gcd/no_change/project_1/gcd_tb_behav.wcfg}
+add_files -fileset sim_1 -norecurse /home/jjh/asyn/gcd/no_change/project_1/gcd_tb_behav.wcfg
+set_property xsim.view /home/jjh/asyn/gcd/no_change/project_1/gcd_tb_behav.wcfg [get_filesets sim_1]
+relaunch_sim
+save_wave_config {/home/jjh/asyn/gcd/no_change/project_1/gcd_tb_behav.wcfg}
+close_sim

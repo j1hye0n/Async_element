@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xczu7ev-ffvc1156-2-e" LaunchTime="1778792273">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="fibonacci_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="fibonacci_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="fibonacci.vdi"/>
+  <File Type="BG-DRC" Name="fibonacci.drc"/>
+  <File Type="BG-BGN" Name="fibonacci.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="fibonacci.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="fibonacci.ltx"/>
+  <File Type="PL-LTX-FILE" Name="fibonacci_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="fibonacci_boot.ltx"/>
+  <File Type="LTX-FILE" Name="fibonacci.ltx"/>
+  <File Type="PL-BIF-FILE" Name="fibonacci_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="fibonacci_boot.bif"/>
+  <File Type="BIF-FILE" Name="fibonacci.bif"/>
+  <File Type="MMI-FILE" Name="fibonacci.mmi"/>
+  <File Type="RBD_FILE" Name="fibonacci.rbd"/>
+  <File Type="NPI_FILE" Name="fibonacci.npi"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="fibonacci_pld_unmask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="fibonacci_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="fibonacci_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="fibonacci_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="fibonacci_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="fibonacci_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="fibonacci_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="fibonacci_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="fibonacci_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="fibonacci_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="fibonacci_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="fibonacci_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="fibonacci_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="fibonacci_markers.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="fibonacci_markers.rnpi"/>
+  <File Type="RCDO-FILE" Name="fibonacci.rcdo"/>
+  <File Type="RNPI_FILE" Name="fibonacci.rnpi"/>
+  <File Type="CFI_FILE" Name="fibonacci.cfi"/>
+  <File Type="RCFI_FILE" Name="fibonacci.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="fibonacci_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="fibonacci_boot.pdi"/>
+  <File Type="PDI-FILE" Name="fibonacci.pdi"/>
+  <File Type="BITSTR-MMI" Name="fibonacci.mmi"/>
+  <File Type="BITSTR-BMM" Name="fibonacci_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="fibonacci.nky"/>
+  <File Type="BITSTR-RBT" Name="fibonacci.rbt"/>
+  <File Type="BITSTR-MSK" Name="fibonacci.msk"/>
+  <File Type="BG-BIN" Name="fibonacci.bin"/>
+  <File Type="BG-BIT" Name="fibonacci.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="fibonacci_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="fibonacci_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="fibonacci_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="fibonacci_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="fibonacci_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="fibonacci_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="fibonacci_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="fibonacci_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="fibonacci_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="fibonacci_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="fibonacci_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="fibonacci_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="fibonacci_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="fibonacci_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="fibonacci_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="fibonacci_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="fibonacci_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="fibonacci_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="fibonacci_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="fibonacci_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="fibonacci_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="fibonacci_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="fibonacci_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="fibonacci_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="fibonacci_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="fibonacci_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="fibonacci_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="fibonacci_drc_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="fibonacci_utilization_routed.pb"/>
+  <File Type="ROUTE-UTIL" Name="fibonacci_utilization_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="fibonacci_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="fibonacci_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="fibonacci_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="fibonacci_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="fibonacci_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="fibonacci_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="fibonacci_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="fibonacci_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="fibonacci_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="fibonacci_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="fibonacci_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="fibonacci_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="fibonacci_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="fibonacci_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="fibonacci_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="fibonacci_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="fibonacci_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="fibonacci_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="fibonacci_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="fibonacci_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="fibonacci_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="fibonacci_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="fibonacci_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="fibonacci.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="fibonacci_methodology_drc_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="fibonacci_utilization_opted.pb"/>
+  <File Type="OPT-UTIL" Name="fibonacci_utilization_opted.rpt"/>
+  <File Type="OPT-DRC" Name="fibonacci_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="fibonacci_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="fibonacci_timing_summary_init.rpt"/>
+  <File Type="REPORTS-TCL" Name="fibonacci_reports.tcl"/>
+  <File Type="PA-TCL" Name="fibonacci.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../barrier.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../defs.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../decoup_hs_reg.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../join.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../reg_fork.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../fibonacci.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../delay_element.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../add_block.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="fibonacci"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../cons.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/fibonacci.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

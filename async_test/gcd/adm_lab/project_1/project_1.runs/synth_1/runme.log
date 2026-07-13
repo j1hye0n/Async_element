@@ -1,0 +1,295 @@
+
+*** Running vivado
+    with args -log gcd.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source gcd.tcl
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Tue May 12 16:00:48 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source gcd.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/jjh/asyn/gcd/adm_lab/project_1/project_1.srcs/utils_1/imports/synth_1/gcd.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top gcd -part xc7a100tftg256-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tftg256-2
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2509797
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2118.559 ; gain = 441.797 ; free physical = 110906 ; free virtual = 197772
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'gcd' [/home/jjh/asyn/gcd/adm_lab/gcd.v:19]
+INFO: [Synth 8-6157] synthesizing module 'mux' [/home/jjh/asyn/gcd/adm_lab/mux.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'mux' (0#1) [/home/jjh/asyn/gcd/adm_lab/mux.v:1]
+INFO: [Synth 8-6157] synthesizing module 'reg_fork' [/home/jjh/asyn/gcd/adm_lab/reg_fork.v:1]
+	Parameter PHASE_INIT_A bound to: 1'b0 
+	Parameter PHASE_INIT_B bound to: 1'b0 
+	Parameter PHASE_INIT_C bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'reg_fork' (0#1) [/home/jjh/asyn/gcd/adm_lab/reg_fork.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sel_a_not_b' [/home/jjh/asyn/gcd/adm_lab/sel_a_not_b.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'sel_a_not_b' (0#1) [/home/jjh/asyn/gcd/adm_lab/sel_a_not_b.v:1]
+INFO: [Synth 8-6157] synthesizing module 'fork_type' [/home/jjh/asyn/gcd/adm_lab/fork_type.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'fork_type' (0#1) [/home/jjh/asyn/gcd/adm_lab/fork_type.v:1]
+INFO: [Synth 8-6157] synthesizing module 'demux' [/home/jjh/asyn/gcd/adm_lab/demux.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'demux' (0#1) [/home/jjh/asyn/gcd/adm_lab/demux.v:1]
+INFO: [Synth 8-6157] synthesizing module 'decoup_hs_reg' [/home/jjh/asyn/gcd/adm_lab/decoup_hs_reg.v:1]
+	Parameter DATA_WIDTH bound to: 1 - type: integer 
+	Parameter VALUE bound to: 1 - type: integer 
+	Parameter PHASE_INIT_IN bound to: 1'b0 
+	Parameter PHASE_INIT_OUT bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'decoup_hs_reg' (0#1) [/home/jjh/asyn/gcd/adm_lab/decoup_hs_reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'sel_a_larger_b' [/home/jjh/asyn/gcd/adm_lab/sel_a_larger_b.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'sel_a_larger_b' (0#1) [/home/jjh/asyn/gcd/adm_lab/sel_a_larger_b.v:1]
+INFO: [Synth 8-6157] synthesizing module 'a_minus_b' [/home/jjh/asyn/gcd/adm_lab/a_minus_b.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'a_minus_b' (0#1) [/home/jjh/asyn/gcd/adm_lab/a_minus_b.v:2]
+INFO: [Synth 8-6157] synthesizing module 'b_minus_a' [/home/jjh/asyn/gcd/adm_lab/b_minus_a.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'b_minus_a' (0#1) [/home/jjh/asyn/gcd/adm_lab/b_minus_a.v:2]
+INFO: [Synth 8-6157] synthesizing module 'merge' [/home/jjh/asyn/gcd/adm_lab/merge.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'merge' (0#1) [/home/jjh/asyn/gcd/adm_lab/merge.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'gcd' (0#1) [/home/jjh/asyn/gcd/adm_lab/gcd.v:19]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2193.496 ; gain = 516.734 ; free physical = 110811 ; free virtual = 197678
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2211.309 ; gain = 534.547 ; free physical = 110811 ; free virtual = 197679
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2211.309 ; gain = 534.547 ; free physical = 110811 ; free virtual = 197679
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2211.309 ; gain = 0.000 ; free physical = 110811 ; free virtual = 197679
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_DX0/phase_a_i_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:10]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_pins -hierarchical -filter {NAME =~ *u_DX0/phase_a_i_*/O}]'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:10]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter NAME'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:15]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_MX0/click_req_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:15]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins -hierarchical -filter NAME]'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:15]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_MX0/click_req_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:21]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_RF0/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:21]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins -hierarchical -filter {NAME =~ *u_MX0/click_req_inferred_*/O}]'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:21]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_MX0/click_req_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:27]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_F0/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:27]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins -hierarchical -filter {NAME =~ *u_MX0/click_req_inferred_*/O}]'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:27]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_F0/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:31]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_R0/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:31]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins -hierarchical -filter {NAME =~ *u_F0/click_inferred_*/O}]'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:31]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_R0/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:35]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_RF1/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:35]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins -hierarchical -filter {NAME =~ *u_R0/click_inferred_*/O}]'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:35]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_RF1/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:39]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_MER0/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:39]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins -hierarchical -filter {NAME =~ *u_RF1/click_inferred_*/O}]'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:39]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_MER0/click_inferred_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:43]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -hierarchical -filter {NAME =~ *u_DX1/phase_a_i_*/O}'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:43]
+CRITICAL WARNING: [Vivado 12-4739] create_generated_clock:No valid object(s) found for '-source [get_pins -hierarchical -filter {NAME =~ *u_MER0/click_inferred_*/O}]'. [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc:43]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [/home/jjh/asyn/gcd/adm_lab/cons/cons.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2333.047 ; gain = 0.000 ; free physical = 110808 ; free virtual = 197675
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2333.082 ; gain = 0.000 ; free physical = 110808 ; free virtual = 197675
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2333.082 ; gain = 656.320 ; free physical = 110815 ; free virtual = 197682
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tftg256-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2341.051 ; gain = 664.289 ; free physical = 110815 ; free virtual = 197682
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2341.051 ; gain = 664.289 ; free physical = 110815 ; free virtual = 197682
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2341.051 ; gain = 664.289 ; free physical = 110812 ; free virtual = 197681
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input    8 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 25    
++---Registers : 
+	               16 Bit    Registers := 3     
+	                1 Bit    Registers := 23    
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2341.051 ; gain = 664.289 ; free physical = 110796 ; free virtual = 197669
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2368.051 ; gain = 691.289 ; free physical = 110719 ; free virtual = 197592
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2368.051 ; gain = 691.289 ; free physical = 110711 ; free virtual = 197584
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2378.074 ; gain = 701.312 ; free physical = 110696 ; free virtual = 197568
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/adm_lab/mux.v:27]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/adm_lab/mux.v:28]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/adm_lab/reg_fork.v:25]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/adm_lab/fork_type.v:25]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/adm_lab/decoup_hs_reg.v:23]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/adm_lab/reg_fork.v:25]
+WARNING: [Synth 8-5396] Clock pin C has keep related attribute (keep/mark_debug/dont_touch) which could create extra logic on its net [/home/jjh/asyn/gcd/adm_lab/merge.v:25]
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2560.887 ; gain = 884.125 ; free physical = 110641 ; free virtual = 197514
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2560.887 ; gain = 884.125 ; free physical = 110641 ; free virtual = 197514
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2560.887 ; gain = 884.125 ; free physical = 110641 ; free virtual = 197514
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2560.887 ; gain = 884.125 ; free physical = 110641 ; free virtual = 197514
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2560.887 ; gain = 884.125 ; free physical = 110641 ; free virtual = 197514
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2560.887 ; gain = 884.125 ; free physical = 110641 ; free virtual = 197514
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |     5|
+|2     |LUT1   |    21|
+|3     |LUT2   |    28|
+|4     |LUT3   |    19|
+|5     |LUT4   |    27|
+|6     |LUT6   |     6|
+|7     |FDCE   |    69|
+|8     |FDPE   |     2|
+|9     |IBUF   |    19|
+|10    |OBUF   |    18|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2560.887 ; gain = 884.125 ; free physical = 110641 ; free virtual = 197514
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 8 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2560.887 ; gain = 762.352 ; free physical = 110641 ; free virtual = 197514
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2560.895 ; gain = 884.125 ; free physical = 110641 ; free virtual = 197514
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2560.895 ; gain = 0.000 ; free physical = 110641 ; free virtual = 197514
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2616.914 ; gain = 0.000 ; free physical = 110827 ; free virtual = 197700
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 910cda78
+INFO: [Common 17-83] Releasing license: Synthesis
+42 Infos, 23 Warnings, 8 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:23 . Memory (MB): peak = 2616.949 ; gain = 1053.492 ; free physical = 110827 ; free virtual = 197699
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1730.289; main = 1730.289; forked = 273.081
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3301.191; main = 2616.918; forked = 960.137
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2640.926 ; gain = 0.000 ; free physical = 110826 ; free virtual = 197698
+INFO: [Common 17-1381] The checkpoint '/home/jjh/asyn/gcd/adm_lab/project_1/project_1.runs/synth_1/gcd.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file gcd_utilization_synth.rpt -pb gcd_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue May 12 16:01:15 2026...

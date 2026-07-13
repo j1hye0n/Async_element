@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" \
+"../../../../../barrier.v" \
+"../../../../../decoup_hs_reg.v" \
+"../../../../../fibonacci.v" \
+"../../../../../join.v" \
+"../../../../../reg_fork.v" \
+"../../../../../fibonacci_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,26 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/a_minus_b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module a_minus_b
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/b_minus_a.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module b_minus_a
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/decoup_hs_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoup_hs_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/demux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module demux
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/fork_type.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fork_type
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/gcd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gcd
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/merge.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module merge
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/reg_fork.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reg_fork
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/sel_a_larger_b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sel_a_larger_b
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/sel_a_not_b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sel_a_not_b
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/gcd_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gcd_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/asyn/gcd/lab/project_1/project_1.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

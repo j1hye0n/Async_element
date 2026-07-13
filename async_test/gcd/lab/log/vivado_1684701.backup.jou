@@ -1,0 +1,53 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu May  7 17:42:23 2026
+# Process ID         : 1684701
+# Current directory  : /home/jjh/asyn/gcd/lab
+# Command line       : vivado
+# Log file           : /home/jjh/asyn/gcd/lab/vivado.log
+# Journal file       : /home/jjh/asyn/gcd/lab/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 208681 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/jjh/asyn/gcd/lab/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config /home/jjh/asyn/gcd/lab/project_1/gcd_tb_behav.wcfg
+source gcd_tb.tcl
+close_sim
+export_ip_user_files -of_objects  [get_files /home/jjh/asyn/gcd/lab/timescale.v] -no_script -reset -force -quiet
+remove_files  /home/jjh/asyn/gcd/lab/timescale.v
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+close_design
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+get_pins -hierarchical -of_
+get_pins -hierarchical -of_objects [get_pins *click_req]
+get_pins -hierarchical [get_pins *click_req]
+get_pins -hierarchical *click_req
+get_pins -hierarchical */click_req
+get_nets -hierarchical */click_req
+get_nets -hierarchical *click_req
+get_pins -of_objects [get_nets u_MX0/click_req]
+get_pins -hierarchical *click*
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+close_design
+open_run synth_1 -name synth_1

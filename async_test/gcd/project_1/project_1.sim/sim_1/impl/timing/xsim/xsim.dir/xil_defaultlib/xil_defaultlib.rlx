@@ -1,0 +1,6 @@
+0.7
+2020.2
+May 21 2025
+22:59:56
+/home/jjh/asyn/gcd/project_1/project_1.sim/sim_1/impl/timing/xsim/testbench_GCD_time_impl.v,1778142948,verilog,,/home/jjh/asyn/gcd/tb_gcd.v,,GCD;comparator;controller;datapath;glbl;register;register_0;register_1,,,../../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/gcd/tb_gcd.v,1777267228,verilog,,,,testbench_GCD,,,../../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,

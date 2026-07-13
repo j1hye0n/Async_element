@@ -1,0 +1,120 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu May  7 23:06:48 2026
+# Process ID         : 1847182
+# Current directory  : /home/jjh/asyn/gcd/adm_lab
+# Command line       : vivado
+# Log file           : /home/jjh/asyn/gcd/adm_lab/vivado.log
+# Journal file       : /home/jjh/asyn/gcd/adm_lab/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 211032 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/jjh/asyn/gcd/adm_lab/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+get_pins *click*
+get_pins [get_nets *click*]
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+open_run synth_1 -name synth_1
+get_pins *click*
+get_pins [get_nets *click*]
+get_nets *click*
+get_nets -hierarchical *click*
+get_pins -hierarchical u_DX0/click*
+get_pins [get_nets -hierarchical u_DX0/click*]
+get_pins [get_nets -hierarchical u_DX0/click*/*]
+get_pins -hierarchical [get_nets -hierarchical u_DX0/click*]
+get_pins -hierarchical [get_nets -hierarchical *u_DX0/click*]
+get_pins -hierarchical [get_nets -hierarchical .*/u_DX0/click*]
+get_pins -hierarchical [get_nets -hierarchical .*/u_MX0/*click*]
+get_pins -hierarchical [get_nets -hierarchical u_MX0/*click*]
+get_pins -hierarchical [get_nets -hierarchical u_MX0/click*]
+get_pins -hierarchical [get_nets -hierarchical *click*]
+get_pins -hierarchical [get_nets -hierarchical click*]
+get_pins -of_objects [get_nets -hierarchical click*]
+get_pins -of_objects [get_nets -hierarchical u_MX0/click*]
+get_pins -of_objects [get_nets -hierarchical .*/u_MX0/click*]
+get_pins -of_objects [get_nets -hierarchical u_DX0/click*]
+get_pins -of_objects [get_nets -hierarchical u_DXO/click*]
+get_pins -of_objects [get_nets -hierarchical u_DXo/click*]
+get_pins -hierarchical u_DX0/click*
+get_pins -hierarchical *u_DX0/click*
+get_pins -hierarchical .*/click*
+get_pins -hierarchical .*click*
+get_pins -hierarchical *click*
+get_cells -hierarchical *u_MX0*
+get_pins -hierarchical *u_MX0*/click*
+get_pins -hierarchical *u_MX0*/*click*
+get_pins [get_cells -hierarchical *u_MX0*]/click*
+get_pins -filter {NAME =~ u_MX0*click*} -hierarchical *
+get_pins -filter {NAME =~ u_DX0*click*} -hierarchical *
+get_pins -filter {NAME =~ *u_DX0*click*} -hierarchical *
+get_cells *u_DX0*
+get_pins -filter {NAME =~ *u_DX0*/*click*} -hierarchical *
+get_pins -of_objects [get_cells -hierarchical *u_DX0*] -filter {NAME=~ *click*}
+get_pins -of_objects [get_cells -hierarchical *u_MX0*] -filter {NAME=~ *click*}
+get_pins -of_objects [get_cells -hierarchical *u_MX0*] -filter {NAME=~ *click*/C}
+get_pins -of_objects [get_cells -hierarchical *u_MX0*] "*click*/C"
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+get_pins -hierarchical -filter {NAME =~ *u_DX0/phase_a_i_*/O}
+close_design
+add_files -fileset constrs_1 -norecurse /home/jjh/asyn/gcd/adm_lab/cons/cons.xdc
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+get_pins -hierarchical -filter {NAME =~ *u_R0/click_inferred_*/O}
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design

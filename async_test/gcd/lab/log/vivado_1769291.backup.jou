@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu May  7 20:36:28 2026
+# Process ID         : 1769291
+# Current directory  : /home/jjh/asyn/gcd/lab
+# Command line       : vivado -mode batch -tcl find_click_net.v
+# Log file           : /home/jjh/asyn/gcd/lab/vivado.log
+# Journal file       : /home/jjh/asyn/gcd/lab/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 211041 MB
+#-----------------------------------------------------------

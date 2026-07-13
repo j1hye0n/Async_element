@@ -1,0 +1,13 @@
+0.7
+2020.2
+May 21 2025
+22:59:56
+/home/jjh/asyn/gcd/comparator.v,1777265702,verilog,,/home/jjh/asyn/gcd/controller.v,,comparator,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/gcd/controller.v,1777265715,verilog,,/home/jjh/asyn/gcd/datapath.v,,controller,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/gcd/datapath.v,1777265729,verilog,,/home/jjh/asyn/gcd/gcd.v,,datapath,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/gcd/gcd.v,1778075505,verilog,,/home/jjh/asyn/gcd/mux.v,,GCD,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/gcd/mux.v,1777265739,verilog,,/home/jjh/asyn/gcd/register.v,,mux,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/gcd/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+/home/jjh/asyn/gcd/register.v,1777265748,verilog,,/home/jjh/asyn/gcd/substractor.v,,register,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/gcd/substractor.v,1777265758,verilog,,/home/jjh/asyn/gcd/tb_gcd.v,,substractor,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/asyn/gcd/tb_gcd.v,1777267228,verilog,,,,testbench_GCD,,,../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,

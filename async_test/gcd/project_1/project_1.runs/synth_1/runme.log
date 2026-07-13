@@ -1,0 +1,265 @@
+
+*** Running vivado
+    with args -log GCD.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source GCD.tcl
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Thu May  7 17:32:35 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source GCD.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/jjh/asyn/gcd/project_1/project_1.srcs/utils_1/imports/synth_1/GCD.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/jjh/asyn/gcd/project_1/project_1.srcs/utils_1/imports/synth_1/GCD.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top GCD -part xc7a100tftg256-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tftg256-2
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1675265
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2119.172 ; gain = 440.797 ; free physical = 111143 ; free virtual = 197684
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'GCD' [/home/jjh/asyn/gcd/gcd.v:3]
+INFO: [Synth 8-6157] synthesizing module 'controller' [/home/jjh/asyn/gcd/controller.v:2]
+INFO: [Synth 8-226] default block is never used [/home/jjh/asyn/gcd/controller.v:34]
+INFO: [Synth 8-226] default block is never used [/home/jjh/asyn/gcd/controller.v:65]
+INFO: [Synth 8-6155] done synthesizing module 'controller' (0#1) [/home/jjh/asyn/gcd/controller.v:2]
+INFO: [Synth 8-6157] synthesizing module 'datapath' [/home/jjh/asyn/gcd/datapath.v:3]
+INFO: [Synth 8-6157] synthesizing module 'substractor' [/home/jjh/asyn/gcd/substractor.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'substractor' (0#1) [/home/jjh/asyn/gcd/substractor.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mux' [/home/jjh/asyn/gcd/mux.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'mux' (0#1) [/home/jjh/asyn/gcd/mux.v:2]
+INFO: [Synth 8-6157] synthesizing module 'register' [/home/jjh/asyn/gcd/register.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'register' (0#1) [/home/jjh/asyn/gcd/register.v:2]
+INFO: [Synth 8-6157] synthesizing module 'comparator' [/home/jjh/asyn/gcd/comparator.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'comparator' (0#1) [/home/jjh/asyn/gcd/comparator.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'datapath' (0#1) [/home/jjh/asyn/gcd/datapath.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'GCD' (0#1) [/home/jjh/asyn/gcd/gcd.v:3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2192.141 ; gain = 513.766 ; free physical = 111048 ; free virtual = 197589
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2206.984 ; gain = 528.609 ; free physical = 111048 ; free virtual = 197589
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2206.984 ; gain = 528.609 ; free physical = 111048 ; free virtual = 197589
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2206.984 ; gain = 0.000 ; free physical = 111048 ; free virtual = 197589
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc]
+Finished Parsing XDC File [/home/jjh/asyn/gcd/project_1/project_1.srcs/constrs_1/new/cons.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2333.723 ; gain = 0.000 ; free physical = 111040 ; free virtual = 197582
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2333.758 ; gain = 0.000 ; free physical = 111040 ; free virtual = 197582
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2333.758 ; gain = 655.383 ; free physical = 111039 ; free virtual = 197581
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tftg256-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2341.727 ; gain = 663.352 ; free physical = 111039 ; free virtual = 197581
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2341.727 ; gain = 663.352 ; free physical = 111039 ; free virtual = 197581
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'cState_reg' in module 'controller'
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_sequential_nState_reg' [/home/jjh/asyn/gcd/controller.v:36]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_onehot_nState_reg' [/home/jjh/asyn/gcd/controller.v:36]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                       a |                              000 |                              000
+                       b |                              001 |                              001
+                       c |                              010 |                              010
+                       d |                              011 |                              011
+                       e |                              100 |                              100
+                       f |                              101 |                              101
+                       g |                              110 |                              110
+                       h |                              111 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'cState_reg' using encoding 'sequential' in module 'controller'
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_sequential_nState_reg' [/home/jjh/asyn/gcd/controller.v:36]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2341.727 ; gain = 663.352 ; free physical = 111038 ; free virtual = 197581
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 3     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 2     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 1     
+	   8 Input    1 Bit        Muxes := 7     
+	   2 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2341.727 ; gain = 663.352 ; free physical = 111037 ; free virtual = 197584
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2369.727 ; gain = 691.352 ; free physical = 110942 ; free virtual = 197489
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2378.727 ; gain = 700.352 ; free physical = 110942 ; free virtual = 197489
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3332] Sequential element (c1/FSM_sequential_nState_reg[2]) is unused and will be removed from module GCD.
+WARNING: [Synth 8-3332] Sequential element (c1/FSM_sequential_nState_reg[1]) is unused and will be removed from module GCD.
+WARNING: [Synth 8-3332] Sequential element (c1/FSM_sequential_nState_reg[0]) is unused and will be removed from module GCD.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2388.742 ; gain = 710.367 ; free physical = 110934 ; free virtual = 197481
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2563.555 ; gain = 885.180 ; free physical = 110792 ; free virtual = 197339
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2563.555 ; gain = 885.180 ; free physical = 110792 ; free virtual = 197339
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2563.555 ; gain = 885.180 ; free physical = 110792 ; free virtual = 197339
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2563.555 ; gain = 885.180 ; free physical = 110792 ; free virtual = 197339
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2563.555 ; gain = 885.180 ; free physical = 110792 ; free virtual = 197339
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2563.555 ; gain = 885.180 ; free physical = 110792 ; free virtual = 197339
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    24|
+|3     |LUT2   |     1|
+|4     |LUT3   |     4|
+|5     |LUT4   |   127|
+|6     |LUT6   |    66|
+|7     |FDRE   |    99|
+|8     |IBUF   |    67|
+|9     |OBUF   |    33|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2563.555 ; gain = 885.180 ; free physical = 110792 ; free virtual = 197339
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.555 ; gain = 758.406 ; free physical = 110792 ; free virtual = 197339
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2563.562 ; gain = 885.180 ; free physical = 110792 ; free virtual = 197339
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2563.562 ; gain = 0.000 ; free physical = 110792 ; free virtual = 197339
+INFO: [Netlist 29-17] Analyzing 24 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2619.582 ; gain = 0.000 ; free physical = 110936 ; free virtual = 197483
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: dd61b223
+INFO: [Common 17-83] Releasing license: Synthesis
+38 Infos, 7 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:23 . Memory (MB): peak = 2619.617 ; gain = 1089.359 ; free physical = 110936 ; free virtual = 197482
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1731.885; main = 1731.885; forked = 273.130
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3301.867; main = 2619.586; forked = 960.137
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2643.594 ; gain = 0.000 ; free physical = 110936 ; free virtual = 197482
+INFO: [Common 17-1381] The checkpoint '/home/jjh/asyn/gcd/project_1/project_1.runs/synth_1/GCD.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file GCD_utilization_synth.rpt -pb GCD_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu May  7 17:33:03 2026...

@@ -1,0 +1,60 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu May  7 16:55:54 2026
+# Process ID         : 1646057
+# Current directory  : /home/jjh/asyn/gcd
+# Command line       : vivado
+# Log file           : /home/jjh/asyn/gcd/vivado.log
+# Journal file       : /home/jjh/asyn/gcd/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 208246 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/jjh/asyn/gcd/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+export_ip_user_files -of_objects  [get_files /home/jjh/asyn/gcd/timescale.v] -no_script -reset -force -quiet
+remove_files  /home/jjh/asyn/gcd/timescale.v
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+get_pins d1/rout/*/out[*]
+get_nets d1/rout/*/out[*]
+get_cells d1/rout/*/out[*]
+get_cells d1/rout/rnout_reg[*]
+get_ports out[*]
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+refresh_design
+launch_simulation -mode post-implementation -type functional
+source testbench_GCD.tcl
+run 50us
+launch_simulation -mode post-implementation -type timing
+source testbench_GCD.tcl
+run 50us
+close_sim
+save_wave_config {/home/jjh/asyn/gcd/project_1/testbench_GCD_func_impl.wcfg}
+add_files -fileset sim_1 -norecurse /home/jjh/asyn/gcd/project_1/testbench_GCD_func_impl.wcfg
+set_property xsim.view /home/jjh/asyn/gcd/project_1/testbench_GCD_func_impl.wcfg [get_filesets sim_1]
+close_sim
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
