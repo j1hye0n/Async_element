@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/test/3to1mux/mux_wRSTN.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_wRSTN
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/test/3to1mux/mux_wRSTN_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_wRSTN_tb

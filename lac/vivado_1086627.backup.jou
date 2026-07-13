@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Apr 14 17:30:08 2026
+# Process ID         : 1086627
+# Current directory  : /home/jjh/test/3to1mux
+# Command line       : vivado
+# Log file           : /home/jjh/test/3to1mux/vivado.log
+# Journal file       : /home/jjh/test/3to1mux/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 1200.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 211609 MB
+#-----------------------------------------------------------
+start_gui
+create_project project_2 /home/jjh/test/3to1mux/project_2 -part xczu7ev-ffvc1156-2-e
+add_files -norecurse /home/jjh/test/3to1mux/lac.v
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse /home/jjh/test/3to1mux/lac_tb.v
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+source lac_tb.tcl
+close_sim
+launch_simulation
+source lac_tb.tcl
+close_sim

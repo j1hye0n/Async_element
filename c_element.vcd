@@ -1,0 +1,56 @@
+$date
+	Wed Mar 25 17:31:20 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module c_element_tb $end
+$var wire 1 ! out $end
+$var reg 1 " a $end
+$var reg 1 # b $end
+$var reg 1 $ rst_n $end
+$var reg 256 % vcd_file [255:0] $end
+$scope module u_c_element $end
+$var wire 1 " a $end
+$var wire 1 # b $end
+$var wire 1 $ rst_n $end
+$var reg 1 ! out $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b101110001011110111011001100011011001000010111101100011010111110110010101101100011001010110110101100101011011100111010000101110011101100110001101100100 %
+0$
+0#
+0"
+0!
+$end
+#5000
+1$
+#15000
+1!
+1#
+1"
+#25000
+0"
+#35000
+0!
+0#
+#55000
+1#
+#65000
+1!
+1"
+#75000
+0#
+#85000
+0!
+0"
+#95000

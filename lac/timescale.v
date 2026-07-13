@@ -1,0 +1,1 @@
+/home/jjh/templates/verilog/timescale.v

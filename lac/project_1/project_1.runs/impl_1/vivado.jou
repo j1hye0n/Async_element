@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Apr 14 10:28:10 2026
+# Process ID         : 931730
+# Current directory  : /home/jjh/test/3to1mux/project_1/project_1.runs/impl_1
+# Command line       : vivado -log mux_wRSTN.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source mux_wRSTN.tcl -notrace
+# Log file           : /home/jjh/test/3to1mux/project_1/project_1.runs/impl_1/mux_wRSTN.vdi
+# Journal file       : /home/jjh/test/3to1mux/project_1/project_1.runs/impl_1/vivado.jou
+# Running On         : woong-Super-Server
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz
+# CPU Frequency      : 2900.366 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 201167 MB
+# Swap memory        : 16000 MB
+# Total Virtual      : 217167 MB
+# Available Virtual  : 208612 MB
+#-----------------------------------------------------------
+source mux_wRSTN.tcl -notrace

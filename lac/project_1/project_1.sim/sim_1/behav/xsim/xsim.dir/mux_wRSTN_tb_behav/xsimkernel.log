@@ -1,0 +1,7 @@
+Running: xsim.dir/mux_wRSTN_tb_behav/xsimk -simmode gui -wdb mux_wRSTN_tb_behav.wdb -simrunnum 0 -socket 33535
+Design successfully loaded
+Design Loading Memory Usage: 177720 KB (Peak: 177776 KB)
+Design Loading CPU Usage: 1180 ms
+Simulation completed
+Simulation Memory Usage: 259456 KB (Peak: 316988 KB)
+Simulation CPU Usage: 1180 ms

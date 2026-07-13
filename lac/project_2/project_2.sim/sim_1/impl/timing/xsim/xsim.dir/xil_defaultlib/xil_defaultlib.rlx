@@ -1,0 +1,6 @@
+0.7
+2020.2
+May 21 2025
+22:59:56
+/home/jjh/test/3to1mux/lac_tb.v,1776158647,verilog,,,,lac_tb,,,../../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/jjh/test/3to1mux/project_2/project_2.sim/sim_1/impl/timing/xsim/lac_tb_time_impl.v,1776160287,verilog,,/home/jjh/test/3to1mux/lac_tb.v,,IBUF_HD3;IBUF_HD4;IBUF_UNIQ_BASE_;glbl;lac,,,../../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef,,,,,

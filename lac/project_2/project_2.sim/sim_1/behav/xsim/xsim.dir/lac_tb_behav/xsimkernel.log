@@ -1,0 +1,7 @@
+Running: xsim.dir/lac_tb_behav/xsimk -simmode gui -wdb lac_tb_behav.wdb -simrunnum 0 -socket 41077
+Design successfully loaded
+Design Loading Memory Usage: 177728 KB (Peak: 177784 KB)
+Design Loading CPU Usage: 1150 ms
+Simulation completed
+Simulation Memory Usage: 259464 KB (Peak: 316996 KB)
+Simulation CPU Usage: 1170 ms

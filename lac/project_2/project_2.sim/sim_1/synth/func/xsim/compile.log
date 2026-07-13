@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/test/3to1mux/project_2/project_2.sim/sim_1/synth/func/xsim/lac_tb_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lac
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/jjh/test/3to1mux/lac_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lac_tb

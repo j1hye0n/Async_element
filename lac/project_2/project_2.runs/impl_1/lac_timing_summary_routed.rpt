@@ -1,0 +1,472 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date              : Tue Apr 14 18:49:25 2026
+| Host              : woong-Super-Server running 64-bit Ubuntu 24.04.4 LTS
+| Command           : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file lac_timing_summary_routed.rpt -pb lac_timing_summary_routed.pb -rpx lac_timing_summary_routed.rpx -warn_on_violation
+| Design            : lac
+| Device            : xczu7ev-ffvc1156
+| Speed File        : -2  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity  Description               Violations  
+---------  --------  ------------------------  ----------  
+TIMING-23  Warning   Combinational loop found  1           
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (0)
+6. checking no_output_delay (0)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (1)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (0)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (0)
+-------------------------------
+ There are 0 ports with no output delay specified.
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (1)
+---------------------
+ There is 1 combinational loop in the design. (HIGH)
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+        inf        0.000                      0                    4          inf        0.000                      0                    4           NA           NA                      NA                    NA  
+
+
+There are no user specified timing constraints.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay             4 Endpoints
+Min Delay             4 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 i_rack
+                            (input port)
+  Destination:            click
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        5.399ns  (logic 3.674ns (68.049%)  route 1.725ns (31.951%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT1=1 LUT4=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    A5                                                0.000     0.000 f  i_rack (IN)
+                         net (fo=0)                   0.000     0.000    i_rack_IBUF_inst/I
+    A5                   INBUF (Prop_INBUF_HDIOB_S_PAD_O)
+                                                      1.059     1.059 f  i_rack_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     1.059    i_rack_IBUF_inst/OUT
+    A5                   IBUFCTRL (Prop_IBUFCTRL_HDIOB_S_I_O)
+                                                      0.000     1.059 f  i_rack_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=3, routed)           0.785     1.843    i_rack_IBUF
+    SLICE_X100Y349       LUT4 (Prop_G6LUT_SLICEL_I1_O)
+                                                      0.149     1.992 r  o_lack_OBUF_inst_i_1/O
+                         net (fo=7, routed)           0.046     2.039    o_rreq_OBUF
+    SLICE_X100Y349       LUT1 (Prop_F6LUT_SLICEL_I0_O)
+                                                      0.097     2.136 r  u_delay/O
+                         net (fo=1, routed)           0.041     2.177    delay
+    SLICE_X100Y349       LUT6 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.051     2.228 r  click_OBUF_inst_i_1/O
+                         net (fo=1, routed)           0.853     3.081    click_OBUF
+    F6                   OBUF (Prop_OUTBUF_HDIOB_M_I_O)
+                                                      2.319     5.399 r  click_OBUF_inst/O
+                         net (fo=0)                   0.000     5.399    click
+    F6                                                                r  click (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 i_rack
+                            (input port)
+  Destination:            sel
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        5.370ns  (logic 3.628ns (67.569%)  route 1.741ns (32.431%))
+  Logic Levels:           5  (IBUFCTRL=1 INBUF=1 LUT2=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    A5                                                0.000     0.000 f  i_rack (IN)
+                         net (fo=0)                   0.000     0.000    i_rack_IBUF_inst/I
+    A5                   INBUF (Prop_INBUF_HDIOB_S_PAD_O)
+                                                      1.059     1.059 f  i_rack_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     1.059    i_rack_IBUF_inst/OUT
+    A5                   IBUFCTRL (Prop_IBUFCTRL_HDIOB_S_I_O)
+                                                      0.000     1.059 f  i_rack_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=3, routed)           0.785     1.843    i_rack_IBUF
+    SLICE_X100Y349       LUT4 (Prop_G6LUT_SLICEL_I1_O)
+                                                      0.149     1.992 r  o_lack_OBUF_inst_i_1/O
+                         net (fo=7, routed)           0.496     2.488    o_rreq_OBUF
+    SLICE_X99Y349        LUT2 (Prop_H6LUT_SLICEL_I0_O)
+                                                      0.099     2.587 r  sel_OBUF_inst_i_1/O
+                         net (fo=1, routed)           0.461     3.048    sel_OBUF
+    D5                   OBUF (Prop_OUTBUF_HDIOB_S_I_O)
+                                                      2.322     5.370 r  sel_OBUF_inst/O
+                         net (fo=0)                   0.000     5.370    sel
+    D5                                                                r  sel (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 i_rack
+                            (input port)
+  Destination:            o_lack
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        5.251ns  (logic 3.527ns (67.168%)  route 1.724ns (32.832%))
+  Logic Levels:           4  (IBUFCTRL=1 INBUF=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    A5                                                0.000     0.000 f  i_rack (IN)
+                         net (fo=0)                   0.000     0.000    i_rack_IBUF_inst/I
+    A5                   INBUF (Prop_INBUF_HDIOB_S_PAD_O)
+                                                      1.059     1.059 f  i_rack_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     1.059    i_rack_IBUF_inst/OUT
+    A5                   IBUFCTRL (Prop_IBUFCTRL_HDIOB_S_I_O)
+                                                      0.000     1.059 f  i_rack_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=3, routed)           0.785     1.843    i_rack_IBUF
+    SLICE_X100Y349       LUT4 (Prop_G6LUT_SLICEL_I1_O)
+                                                      0.149     1.992 r  o_lack_OBUF_inst_i_1/O
+                         net (fo=7, routed)           0.939     2.932    o_rreq_OBUF
+    E5                   OBUF (Prop_OUTBUF_HDIOB_S_I_O)
+                                                      2.320     5.251 r  o_lack_OBUF_inst/O
+                         net (fo=0)                   0.000     5.251    o_lack
+    E5                                                                r  o_lack (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 i_rack
+                            (input port)
+  Destination:            o_rreq
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        5.236ns  (logic 3.532ns (67.450%)  route 1.704ns (32.550%))
+  Logic Levels:           4  (IBUFCTRL=1 INBUF=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    A5                                                0.000     0.000 f  i_rack (IN)
+                         net (fo=0)                   0.000     0.000    i_rack_IBUF_inst/I
+    A5                   INBUF (Prop_INBUF_HDIOB_S_PAD_O)
+                                                      1.059     1.059 f  i_rack_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     1.059    i_rack_IBUF_inst/OUT
+    A5                   IBUFCTRL (Prop_IBUFCTRL_HDIOB_S_I_O)
+                                                      0.000     1.059 f  i_rack_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=3, routed)           0.785     1.843    i_rack_IBUF
+    SLICE_X100Y349       LUT4 (Prop_G6LUT_SLICEL_I1_O)
+                                                      0.149     1.992 r  o_lack_OBUF_inst_i_1/O
+                         net (fo=7, routed)           0.920     2.912    o_rreq_OBUF
+    D6                   OBUF (Prop_OUTBUF_HDIOB_M_I_O)
+                                                      2.324     5.236 r  o_rreq_OBUF_inst/O
+                         net (fo=0)                   0.000     5.236    o_rreq
+    D6                                                                r  o_rreq (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 i_rack
+                            (input port)
+  Destination:            sel
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        1.931ns  (logic 1.517ns (78.526%)  route 0.415ns (21.474%))
+  Logic Levels:           4  (IBUFCTRL=1 INBUF=1 LUT2=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    A5                                                0.000     0.000 r  i_rack (IN)
+                         net (fo=0)                   0.000     0.000    i_rack_IBUF_inst/I
+    A5                   INBUF (Prop_INBUF_HDIOB_S_PAD_O)
+                                                      0.392     0.392 r  i_rack_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.392    i_rack_IBUF_inst/OUT
+    A5                   IBUFCTRL (Prop_IBUFCTRL_HDIOB_S_I_O)
+                                                      0.000     0.392 r  i_rack_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=3, routed)           0.240     0.632    i_rack_IBUF
+    SLICE_X99Y349        LUT2 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.060     0.692 r  sel_OBUF_inst_i_1/O
+                         net (fo=1, routed)           0.175     0.867    sel_OBUF
+    D5                   OBUF (Prop_OUTBUF_HDIOB_S_I_O)
+                                                      1.064     1.931 r  sel_OBUF_inst/O
+                         net (fo=0)                   0.000     1.931    sel
+    D5                                                                r  sel (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 i_lreq
+                            (input port)
+  Destination:            o_lack
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        2.265ns  (logic 1.490ns (65.782%)  route 0.775ns (34.218%))
+  Logic Levels:           4  (IBUFCTRL=1 INBUF=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    B5                                                0.000     0.000 r  i_lreq (IN)
+                         net (fo=0)                   0.000     0.000    i_lreq_IBUF_inst/I
+    B5                   INBUF (Prop_INBUF_HDIOB_M_PAD_O)
+                                                      0.388     0.388 r  i_lreq_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.388    i_lreq_IBUF_inst/OUT
+    B5                   IBUFCTRL (Prop_IBUFCTRL_HDIOB_M_I_O)
+                                                      0.000     0.388 r  i_lreq_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=2, routed)           0.375     0.763    i_lreq_IBUF
+    SLICE_X100Y349       LUT4 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.040     0.803 r  o_lack_OBUF_inst_i_1/O
+                         net (fo=7, routed)           0.400     1.203    o_rreq_OBUF
+    E5                   OBUF (Prop_OUTBUF_HDIOB_S_I_O)
+                                                      1.062     2.265 r  o_lack_OBUF_inst/O
+                         net (fo=0)                   0.000     2.265    o_lack
+    E5                                                                r  o_lack (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 i_lreq
+                            (input port)
+  Destination:            click
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        2.297ns  (logic 1.490ns (64.859%)  route 0.807ns (35.141%))
+  Logic Levels:           4  (IBUFCTRL=1 INBUF=1 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    B5                                                0.000     0.000 r  i_lreq (IN)
+                         net (fo=0)                   0.000     0.000    i_lreq_IBUF_inst/I
+    B5                   INBUF (Prop_INBUF_HDIOB_M_PAD_O)
+                                                      0.388     0.388 r  i_lreq_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.388    i_lreq_IBUF_inst/OUT
+    B5                   IBUFCTRL (Prop_IBUFCTRL_HDIOB_M_I_O)
+                                                      0.000     0.388 r  i_lreq_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=2, routed)           0.375     0.763    i_lreq_IBUF
+    SLICE_X100Y349       LUT6 (Prop_H6LUT_SLICEL_I2_O)
+                                                      0.041     0.804 r  click_OBUF_inst_i_1/O
+                         net (fo=1, routed)           0.432     1.236    click_OBUF
+    F6                   OBUF (Prop_OUTBUF_HDIOB_M_I_O)
+                                                      1.061     2.297 r  click_OBUF_inst/O
+                         net (fo=0)                   0.000     2.297    click
+    F6                                                                r  click (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 i_lreq
+                            (input port)
+  Destination:            o_rreq
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        2.301ns  (logic 1.495ns (64.964%)  route 0.806ns (35.036%))
+  Logic Levels:           4  (IBUFCTRL=1 INBUF=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    B5                                                0.000     0.000 r  i_lreq (IN)
+                         net (fo=0)                   0.000     0.000    i_lreq_IBUF_inst/I
+    B5                   INBUF (Prop_INBUF_HDIOB_M_PAD_O)
+                                                      0.388     0.388 r  i_lreq_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.388    i_lreq_IBUF_inst/OUT
+    B5                   IBUFCTRL (Prop_IBUFCTRL_HDIOB_M_I_O)
+                                                      0.000     0.388 r  i_lreq_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=2, routed)           0.375     0.763    i_lreq_IBUF
+    SLICE_X100Y349       LUT4 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.040     0.803 r  o_lack_OBUF_inst_i_1/O
+                         net (fo=7, routed)           0.431     1.234    o_rreq_OBUF
+    D6                   OBUF (Prop_OUTBUF_HDIOB_M_I_O)
+                                                      1.067     2.301 r  o_rreq_OBUF_inst/O
+                         net (fo=0)                   0.000     2.301    o_rreq
+    D6                                                                r  o_rreq (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+

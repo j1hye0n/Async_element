@@ -1,0 +1,2 @@
+VCD info: dumpfile ./vcd/encode.vcd opened for output.
+encode_tb.v:24: $finish called at 500000 (1ps)
